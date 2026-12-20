@@ -1,0 +1,20 @@
+{
+  "source_hashes": {
+    "aston-martin-manual_brakes.pdf": "4544e6e63657758036c97bbc0c6a7d949caa649ea7dd0944f08f9a4e355736da"
+  },
+  "processed_at": "2026-12-09T10:58:56+00:00",
+  "pages": 39,
+  "chunks": 535,
+  "tables": 40,
+  "facts": 339,
+  "rules": 12,
+  "index": {
+    "embedding_backend": "sentence_transformers",
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "fallback_reason": null,
+    "vector_engine": "faiss",
+    "vectors": 534,
+    "dimension": 384,
+    "requested_provider": "sentence_transformers"
+  }
+}

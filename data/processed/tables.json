@@ -1,0 +1,2002 @@
+[
+ {
+  "table_type": "specification",
+  "col": 0,
+  "rows": [
+   {
+    "group": "Oils/Greases",
+    "column_header": null,
+    "label": "Brake Fluid",
+    "cells": [
+     "Castrol Response SuperDOT 4 (Not silicon based brake fluid)"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "Castrol Response SuperDOT 4 (Not silicon based brake fluid)",
+      "number": null,
+      "number_max": null,
+      "unit": null,
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake discs",
+    "column_header": "Front",
+    "label": "Brake disc initial thickness",
+    "cells": [
+     "32 mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "32 mm",
+      "number": 32.0,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake discs",
+    "column_header": "Front",
+    "label": "Brake disc Min. thickness",
+    "cells": [
+     "30 mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "30 mm",
+      "number": 30.0,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake discs",
+    "column_header": "Front",
+    "label": "Brake Disc ‘Runout’",
+    "cells": [
+     "<70 μm measured @ 2 mm in from the brake disc edge."
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "<70 μm measured @ 2 mm in from the brake disc edge.",
+      "number": 70.0,
+      "number_max": null,
+      "unit": null,
+      "comparator": "<",
+      "tolerance": null,
+      "qualifier": "μm measured @ 2 mm in from the brake disc edge."
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 632.84814453125,
+  "y1": 777.2081909179688,
+  "x0": 33.1199951171875,
+  "x1": 275.818359375,
+  "table_id": "T02-1",
+  "pdf_page": 2,
+  "printed_page": "6-3-2",
+  "section": "06.03",
+  "subsystem": "Front Disc Brake",
+  "document_version": "Version 6, March 2010",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 1,
+  "rows": [
+   {
+    "group": "Brake pads",
+    "column_header": null,
+    "label": "New pad thickness",
+    "cells": [
+     "9.4 mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "9.4 mm",
+      "number": 9.4,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake pads",
+    "column_header": null,
+    "label": "Minimum lining thickness",
+    "cells": [
+     "2.5 mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "2.5 mm",
+      "number": 2.5,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Hose Unions",
+    "cells": [
+     "22",
+     "16.5"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "22",
+      "number": 22.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "16.5",
+      "number": 16.5,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Hose Bracket to Body",
+    "cells": [
+     "9",
+     "6.6"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "9",
+      "number": 9.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "6.6",
+      "number": 6.6,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Caliper to Vertical Link",
+    "cells": [
+     "20 + 66°-70°",
+     "15 + 66°-70°"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "20 + 66°-70°",
+      "number": 20.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 66°-70°"
+     },
+     {
+      "text": "15 + 66°-70°",
+      "number": 15.0,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 66°-70°"
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Handbrake Caliper to Vertical Link",
+    "cells": [
+     "15 +90°-94° 11.5 + 90°-94°"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "15 +90°-94° 11.5 + 90°-94°",
+      "number": 15.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+90°-94° 11.5 + 90°-94°"
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Disc Screws",
+    "cells": [
+     "10.5",
+     "8"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "10.5",
+      "number": 10.5,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "8",
+      "number": 8.0,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 523.88818359375,
+  "y1": 709.1680297851562,
+  "x0": 288.23968505859375,
+  "x1": 534.5296020507812,
+  "table_id": "T02-2",
+  "pdf_page": 2,
+  "printed_page": "6-3-2",
+  "section": "06.03",
+  "subsystem": "Front Disc Brake",
+  "document_version": "Version 6, March 2010",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Front Brake Disc Set - Renew",
+    "side": null,
+    "code": "06.03.AA",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Front Brake Disc Set - Renew",
+  "y0": 126.14816284179688,
+  "y1": 166.4486846923828,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T03-1",
+  "pdf_page": 3,
+  "printed_page": "6-3-3",
+  "section": "06.03",
+  "subsystem": "Front Disc Brake",
+  "document_version": "Version 6, March 2010",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 0
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Front caliper-Renew",
+    "side": "Right",
+    "code": "06.03.AB",
+    "flags": []
+   },
+   {
+    "label": "Front caliper-Renew",
+    "side": "Left",
+    "code": "06.03.AC",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Front Caliper-Renew",
+  "y0": 103.16812133789062,
+  "y1": 157.46823120117188,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T04-1",
+  "pdf_page": 4,
+  "printed_page": "6-3-4",
+  "section": "06.03",
+  "subsystem": "Front Disc Brake",
+  "document_version": "Version 6, March 2010",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Front Pad Kit - Renew",
+    "side": null,
+    "code": "06.03.AD",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Front Pad Kit - Renew",
+  "y0": 247.16812133789062,
+  "y1": 287.46844482421875,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T05-1",
+  "pdf_page": 5,
+  "printed_page": "6-3-5",
+  "section": "06.03",
+  "subsystem": "Front Disc Brake",
+  "document_version": "Version 6, March 2010",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Front Brake Hose Assembly-Renew",
+    "side": "Right",
+    "code": "06.03.AE",
+    "flags": []
+   },
+   {
+    "label": "Front Brake Hose Assembly-Renew",
+    "side": "Left",
+    "code": "06.03.AF",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Front Brake Hose Assembly - Renew",
+  "y0": 353.1881408691406,
+  "y1": 407.4881896972656,
+  "x0": 316.6199951171875,
+  "x1": 447.64385986328125,
+  "table_id": "T05-2",
+  "pdf_page": 5,
+  "printed_page": "6-3-5",
+  "section": "06.03",
+  "subsystem": "Front Disc Brake",
+  "document_version": "Version 6, March 2010",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 0,
+  "rows": [
+   {
+    "group": "Oils/Greases",
+    "column_header": null,
+    "label": "Brake Fluid",
+    "cells": [
+     "Castrol Response Super DOT 4 (Not silicon based brake fluid)"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "Castrol Response Super DOT 4 (Not silicon based brake fluid)",
+      "number": null,
+      "number_max": null,
+      "unit": null,
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake discs",
+    "column_header": null,
+    "label": "Brake disc initial thickness",
+    "cells": [
+     "28.0 mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "28.0 mm",
+      "number": 28.0,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake discs",
+    "column_header": null,
+    "label": "Brake disc Min. thickness",
+    "cells": [
+     "26.0 mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "26.0 mm",
+      "number": 26.0,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Brake discs",
+    "column_header": null,
+    "label": "Brake Disc ‘Runout’",
+    "cells": [
+     "<70 mm measured @ 2 mm in from the brake disc edge."
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "<70 mm measured @ 2 mm in from the brake disc edge.",
+      "number": 70.0,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": "<",
+      "tolerance": null,
+      "qualifier": "measured @ 2 mm in from the brake disc edge."
+     }
+    ]
+   },
+   {
+    "group": "Brake pads",
+    "column_header": null,
+    "label": "Minimum lining thickness",
+    "cells": [
+     "2.5"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "2.5",
+      "number": 2.5,
+      "number_max": null,
+      "unit": null,
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 549.2081298828125,
+  "y1": 688.5287475585938,
+  "x0": 61.5,
+  "x1": 304.5469055175781,
+  "table_id": "T07-1",
+  "pdf_page": 7,
+  "printed_page": "6-4-1",
+  "section": "06.04",
+  "subsystem": "Rear Disc Brakes",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 1,
+  "rows": [
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake hose unions",
+    "cells": [
+     "22",
+     "16.5"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "22",
+      "number": 22.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "16.5",
+      "number": 16.5,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Service brake Caliper to Vertical Link",
+    "cells": [
+     "20 + 66°-70°",
+     "15 + 66°-70°"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "20 + 66°-70°",
+      "number": 20.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 66°-70°"
+     },
+     {
+      "text": "15 + 66°-70°",
+      "number": 15.0,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 66°-70°"
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Handbrake Caliper to Vertical Link",
+    "cells": [
+     "15 + 90°-94° 11.5 + 90°-94°"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "15 + 90°-94° 11.5 + 90°-94°",
+      "number": 15.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 90°-94° 11.5 + 90°-94°"
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 527.1881103515625,
+  "y1": 617.4888916015625,
+  "x0": 316.6199951171875,
+  "x1": 560.8846435546875,
+  "table_id": "T07-2",
+  "pdf_page": 7,
+  "printed_page": "6-4-1",
+  "section": "06.04",
+  "subsystem": "Rear Disc Brakes",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Rear Brake Disc Set-Renew",
+    "side": null,
+    "code": "06.04.AA",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Rear Brake Disc Set-Renew",
+  "y0": 126.14816284179688,
+  "y1": 166.4486846923828,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T08-1",
+  "pdf_page": 8,
+  "printed_page": "6-4-2",
+  "section": "06.04",
+  "subsystem": "Rear Disc Brakes",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Rear Caliper-Renew",
+    "side": "RH",
+    "code": "06.04.AB",
+    "flags": []
+   },
+   {
+    "label": "Rear Caliper-Renew",
+    "side": "LH",
+    "code": "06.04.AC",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "RH/LH Rear Caliper-Renew",
+  "y0": 309.1481628417969,
+  "y1": 363.4484558105469,
+  "x0": 288.239990234375,
+  "x1": 419.2379150390625,
+  "table_id": "T08-2",
+  "pdf_page": 8,
+  "printed_page": "6-4-2",
+  "section": "06.04",
+  "subsystem": "Rear Disc Brakes",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Rear Pad Kit-Renew",
+    "side": null,
+    "code": "06.04.AD",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Rear Pad Kit-Renew",
+  "y0": 527.1881103515625,
+  "y1": 567.4884033203125,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T09-1",
+  "pdf_page": 9,
+  "printed_page": "6-4-3",
+  "section": "06.04",
+  "subsystem": "Rear Disc Brakes",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 0
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Rear Brake Hose Assembly-Renew",
+    "side": "RH",
+    "code": "06.04.AE",
+    "flags": []
+   },
+   {
+    "label": "Rear Brake Hose Assembly-Renew",
+    "side": "LH",
+    "code": "06.04-AF",
+    "flags": [
+     "code_format_anomaly:06.04-AF"
+    ]
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Rear Brake Hose Assembly-Renew",
+  "y0": 105.14816284179688,
+  "y1": 159.44845581054688,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T10-1",
+  "pdf_page": 10,
+  "printed_page": "6-4-4",
+  "section": "06.04",
+  "subsystem": "Rear Disc Brakes",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 0,
+  "rows": [
+   {
+    "group": "Brake pads",
+    "column_header": null,
+    "label": "Minimum lining thickness",
+    "cells": [
+     "2mm"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "2mm",
+      "number": 2.0,
+      "number_max": null,
+      "unit": "mm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Caliper to Vertical Link",
+    "cells": [
+     "15 + 92°",
+     "11.5 + 92°"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "15 + 92°",
+      "number": 15.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 92°"
+     },
+     {
+      "text": "11.5 + 92°",
+      "number": 11.5,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": "+ 92°"
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 665.3681640625,
+  "y1": 736.6486206054688,
+  "x0": 61.5,
+  "x1": 305.0880126953125,
+  "table_id": "T11-1",
+  "pdf_page": 11,
+  "printed_page": "6-5-1",
+  "section": "06.05",
+  "subsystem": "Hand Brake",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Handbrake Caliper-Renew",
+    "side": "RH",
+    "code": "06.05.AB",
+    "flags": []
+   },
+   {
+    "label": "Handbrake Caliper-Renew",
+    "side": "LH",
+    "code": "06.05.BB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "RH/LH Handbrake Caliper-Renew",
+  "y0": 126.14816284179688,
+  "y1": 180.44845581054688,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T12-1",
+  "pdf_page": 12,
+  "printed_page": "6-5-2",
+  "section": "06.05",
+  "subsystem": "Hand Brake",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 3
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Handbrake Lever Assembly-Renew",
+    "side": null,
+    "code": "06.05.CB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Handbrake Lever Assembly-Renew",
+  "y0": 247.16812133789062,
+  "y1": 287.46844482421875,
+  "x0": 288.239990234375,
+  "x1": 419.2379150390625,
+  "table_id": "T12-2",
+  "pdf_page": 12,
+  "printed_page": "6-5-2",
+  "section": "06.05",
+  "subsystem": "Hand Brake",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 3
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Handbrake Pad Set-Renew",
+    "side": null,
+    "code": "06.05.DB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Handbrake Pad Set-Renew",
+  "y0": 596.1881713867188,
+  "y1": 636.4884033203125,
+  "x0": 288.239990234375,
+  "x1": 419.2379150390625,
+  "table_id": "T12-3",
+  "pdf_page": 12,
+  "printed_page": "6-5-2",
+  "section": "06.05",
+  "subsystem": "Hand Brake",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 3
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Handbrake Cable Assembly-Adjust",
+    "side": null,
+    "code": "06.05.DC",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Handbrake Cable Assembly-Adjust",
+  "y0": 393.14813232421875,
+  "y1": 433.44866943359375,
+  "x0": 61.5,
+  "x1": 192.51683044433594,
+  "table_id": "T13-1",
+  "pdf_page": 13,
+  "printed_page": "6-5-3",
+  "section": "06.05",
+  "subsystem": "Hand Brake",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Handbrake Cable Assembly-Renew",
+    "side": null,
+    "code": "06.05.DD",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Handbrake Cable Assembly-Vehicle Set-Renew",
+  "y0": 635.1881713867188,
+  "y1": 675.4884033203125,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T13-2",
+  "pdf_page": 13,
+  "printed_page": "6-5-3",
+  "section": "06.05",
+  "subsystem": "Hand Brake",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 1,
+  "rows": [
+   {
+    "group": "Oils/Greases",
+    "column_header": null,
+    "label": "Brake Fluid",
+    "cells": [
+     "Castrol Response Super Dot 4"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "Castrol Response Super Dot 4",
+      "number": null,
+      "number_max": null,
+      "unit": null,
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Master Cylinder Mount",
+    "cells": [
+     "25 (+/- 4)"
+    ],
+    "units": [
+     "Nm"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "25 (+/- 4)",
+      "number": 25.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": 4.0,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Pipe Unions",
+    "cells": [
+     "17"
+    ],
+    "units": [
+     "Nm"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "17",
+      "number": 17.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake fluid reservoir securing pin",
+    "cells": [
+     "4"
+    ],
+    "units": [
+     "Nm"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "4",
+      "number": 4.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Pressure Sensor",
+    "cells": [
+     "35 (+/- 2)"
+    ],
+    "units": [
+     "Nm"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "35 (+/- 2)",
+      "number": 35.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": 2.0,
+      "qualifier": null
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 507.8080749511719,
+  "y1": 621.1476440429688,
+  "x0": 316.6199951171875,
+  "x1": 536.2412109375,
+  "table_id": "T15-1",
+  "pdf_page": 15,
+  "printed_page": "6-6-1",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Pedal Box Assembly-Renew",
+    "side": null,
+    "code": "06.06.AB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Pedal Box Assembly - Renew",
+  "y0": 126.14816284179688,
+  "y1": 166.4486846923828,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T16-1",
+  "pdf_page": 16,
+  "printed_page": "6-6-2",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Brake Master Cylinder Assembly- Renew",
+    "side": "RHD",
+    "code": "06.06.EB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "RHD-Brake Master Cylinder Assembly-Renew",
+  "y0": 218.18814086914062,
+  "y1": 270.428466796875,
+  "x0": 288.239990234375,
+  "x1": 419.2379150390625,
+  "table_id": "T16-2",
+  "pdf_page": 16,
+  "printed_page": "6-6-2",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Master Cylinder Assembly- Renew",
+    "side": "LHD",
+    "code": "06.07.EA",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "LHD-Brake Master Cylinder Assembly-Renew",
+  "y0": 178.16812133789062,
+  "y1": 230.46827697753906,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T17-1",
+  "pdf_page": 17,
+  "printed_page": "6-6-3",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Clutch Master Cylinder Assembly- Renew",
+    "side": null,
+    "code": "06.06.AE",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Clutch Master Cylinder Assembly-Renew",
+  "y0": 227.18814086914062,
+  "y1": 279.428466796875,
+  "x0": 316.6199951171875,
+  "x1": 447.64385986328125,
+  "table_id": "T17-2",
+  "pdf_page": 17,
+  "printed_page": "6-6-3",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Front Caliper Hose Assembly-Renew",
+    "side": "RH",
+    "code": "06.06.BA",
+    "flags": []
+   },
+   {
+    "label": "Front Caliper Hose Assembly-Renew",
+    "side": "LH",
+    "code": "06.06.BB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "RH/LH Front Caliper Hose Assembly-Renew",
+  "y0": 347.1881408691406,
+  "y1": 401.4881896972656,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T18-1",
+  "pdf_page": 18,
+  "printed_page": "6-6-4",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Rear Brake Caliper Tube Assembly- Renew",
+    "side": null,
+    "code": "06.06.BD",
+    "flags": []
+   },
+   {
+    "label": "Rear Brake Caliper Tube Assembly- Renew",
+    "side": null,
+    "code": "06.06.BE",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "RH/LH Rear Brake Caliper Tube Assembly-Renew",
+  "y0": 120.14816284179688,
+  "y1": 198.4281768798828,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T19-1",
+  "pdf_page": 19,
+  "printed_page": "6-6-5",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Master Cylinder to Modulator Secondary Tube Assembly-Renew",
+    "side": "LHD",
+    "code": "06.06.BF",
+    "flags": []
+   },
+   {
+    "label": "Brake Master Cylinder to Modulator Primary Tube Assembly-Renew",
+    "side": "RHD",
+    "code": "06.06.CF",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Master Cylinder to Modulator Secondary Tube Assembly-Renew",
+  "y0": 210.14816284179688,
+  "y1": 288.42816162109375,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T20-1",
+  "pdf_page": 20,
+  "printed_page": "6-6-6",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 0
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Master Cylinder to Modulator Primary Tube Assembly-Renew",
+    "side": "LHD",
+    "code": "06.06.BG",
+    "flags": []
+   },
+   {
+    "label": "Brake Master Cylinder to Modulator Primary Tube Assembly-Renew",
+    "side": "RHD",
+    "code": "06.06.CG",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Master Cylinder to Modulator Primary Tube Assembly-Renew",
+  "y0": 120.14816284179688,
+  "y1": 198.4281768798828,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T21-1",
+  "pdf_page": 21,
+  "printed_page": "6-6-7",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Rear Wheel Brake Front to Rear Tube Assembly-Renew",
+    "side": "RH",
+    "code": "06.06.BH",
+    "flags": []
+   },
+   {
+    "label": "Rear Wheel Brake Front to Rear Tube Assembly-Renew",
+    "side": "LH",
+    "code": "06.06.BJ",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Rear Wheel Brake Front to Rear Tube Assembly-Renew",
+  "y0": 120.14816284179688,
+  "y1": 198.4281768798828,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T22-1",
+  "pdf_page": 22,
+  "printed_page": "6-6-8",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Front Caliper to Modulator Tube Assembly-Renew",
+    "side": "RH",
+    "code": "06.06.BK",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "RH Front Caliper to Modulator Tube Assembly-Renew",
+  "y0": 140.18814086914062,
+  "y1": 192.42848205566406,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T23-1",
+  "pdf_page": 23,
+  "printed_page": "6-6-9",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Rear Wheel Brake Tube Assembly- Renew",
+    "side": "RH",
+    "code": "06.06.BL",
+    "flags": []
+   },
+   {
+    "label": "Rear Wheel Brake Tube Assembly- Renew",
+    "side": "LH",
+    "code": "06.06.BM",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Rear Wheel Brake Tube Assembly-Renew",
+  "y0": 511.1681213378906,
+  "y1": 589.4481201171875,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T24-1",
+  "pdf_page": 24,
+  "printed_page": "6-6-10",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Dynamic Stability Control Module- Renew",
+    "side": null,
+    "code": "06.06.EA",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Dynamic Stability Control Module-Renew",
+  "y0": 582.2080688476562,
+  "y1": 634.448486328125,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T25-1",
+  "pdf_page": 25,
+  "printed_page": "6-6-11",
+  "section": "06.06",
+  "subsystem": "Brake Actuation System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 0,
+  "rows": [
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake Booster Mount",
+    "cells": [
+     "21-24",
+     "15.5-18"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "21-24",
+      "number": 21.0,
+      "number_max": 24.0,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "15.5-18",
+      "number": 15.5,
+      "number_max": 18.0,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   }
+  ],
+  "warnings": [],
+  "y0": 107.18814086914062,
+  "y1": 147.44857788085938,
+  "x0": 33.119998931884766,
+  "x1": 277.39630126953125,
+  "table_id": "T30-1",
+  "pdf_page": 30,
+  "printed_page": "6-7-2",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Booster-Renew",
+    "side": null,
+    "code": "06.07.AB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Booster-RHD-Renew",
+  "y0": 189.14816284179688,
+  "y1": 229.4486846923828,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T30-2",
+  "pdf_page": 30,
+  "printed_page": "6-7-2",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Brake Booster-Renew",
+    "side": null,
+    "code": "06.07.AC",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Booster-LHD-Renew",
+  "y0": 147.14816284179688,
+  "y1": 187.4486846923828,
+  "x0": 288.239990234375,
+  "x1": 419.2379150390625,
+  "table_id": "T30-3",
+  "pdf_page": 30,
+  "printed_page": "6-7-2",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Fluid Reservoir-Renew",
+    "side": "LHD",
+    "code": "06.07.DA",
+    "flags": []
+   },
+   {
+    "label": "Brake Fluid Reservoir-Renew",
+    "side": "RHD",
+    "code": "06.07.DH",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Fluid Reservoir-Renew",
+  "y0": 342.14813232421875,
+  "y1": 396.4484558105469,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T31-1",
+  "pdf_page": 31,
+  "printed_page": "6-7-3",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 1,
+  "rows": [
+   {
+    "label": "Brake Bleeding with AMDS",
+    "side": null,
+    "code": "06.07.DD",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Bleeding - AMDS",
+  "y0": 394.1681213378906,
+  "y1": 434.4686584472656,
+  "x0": 316.6199951171875,
+  "x1": 447.64385986328125,
+  "table_id": "T31-2",
+  "pdf_page": 31,
+  "printed_page": "6-7-3",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 2
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Master Cylinder and Vacuum Booster-Renew",
+    "side": "LHD",
+    "code": "06.07.DE",
+    "flags": []
+   },
+   {
+    "label": "Brake Master Cylinder and Vacuum Booster-Renew",
+    "side": "RHD",
+    "code": "06.07.DG",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Master Cylinder and Vacuum Booster-Renew",
+  "y0": 570.5081787109375,
+  "y1": 648.787841796875,
+  "x0": 33.119998931884766,
+  "x1": 164.05416870117188,
+  "table_id": "T32-1",
+  "pdf_page": 32,
+  "printed_page": "6-7-4",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "Brake Master Cylinder-Renew",
+    "side": "LHD",
+    "code": "06.07.EA",
+    "flags": []
+   },
+   {
+    "label": "Brake Master Cylinder-Renew",
+    "side": "RHD",
+    "code": "06.07.EB",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Brake Master Cylinder-Renew",
+  "y0": 123.14816284179688,
+  "y1": 177.44845581054688,
+  "x0": 61.5,
+  "x1": 192.51980590820312,
+  "table_id": "T33-1",
+  "pdf_page": 33,
+  "printed_page": "6-7-5",
+  "section": "06.07",
+  "subsystem": "Power Brake System",
+  "document_version": "May 2007",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ },
+ {
+  "table_type": "specification",
+  "col": 0,
+  "rows": [
+   {
+    "group": "Oils/Greases",
+    "column_header": null,
+    "label": "Brake Fluid",
+    "cells": [
+     "Castrol Response Super Dot 4"
+    ],
+    "units": [],
+    "flags": [],
+    "values": [
+     {
+      "text": "Castrol Response Super Dot 4",
+      "number": null,
+      "number_max": null,
+      "unit": null,
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Modulator to Bracket",
+    "cells": [
+     "5",
+     "4"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "5",
+      "number": 5.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "4",
+      "number": 4.0,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Modulator / Bracket to body",
+    "cells": [
+     "9",
+     "7"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "9",
+      "number": 9.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "7",
+      "number": 7.0,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "Brake hose unions",
+    "cells": [
+     "17",
+     "13"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [],
+    "values": [
+     {
+      "text": "17",
+      "number": 17.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "13",
+      "number": 13.0,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   },
+   {
+    "group": "Torque Figures",
+    "column_header": null,
+    "label": "",
+    "cells": [
+     "14",
+     "10.5"
+    ],
+    "units": [
+     "Nm",
+     "lb ft"
+    ],
+    "flags": [
+     "label_not_printed"
+    ],
+    "values": [
+     {
+      "text": "14",
+      "number": 14.0,
+      "number_max": null,
+      "unit": "Nm",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     },
+     {
+      "text": "10.5",
+      "number": 10.5,
+      "number_max": null,
+      "unit": "lb ft",
+      "comparator": null,
+      "tolerance": null,
+      "qualifier": null
+     }
+    ]
+   }
+  ],
+  "warnings": [
+   "Row with values ['14', '10.5'] has no printed label (manual layout); needs manual verification",
+   "Row with values ['17 Nm.', '14 Nm.', '17 Nm.', '14 Nm.'] has no printed label (manual layout); needs manual verification",
+   "Row with values ['14 Nm.', '17 Nm.'] has no printed label (manual layout); needs manual verification",
+   "Diagram annotation ['17 Nm.', '14 Nm.', '17 Nm.', '14 Nm.'] ignored (diagram content NOT PROCESSED)",
+   "Diagram annotation ['14 Nm.', '17 Nm.'] ignored (diagram content NOT PROCESSED)"
+  ],
+  "y0": 534.38818359375,
+  "y1": 734.136962890625,
+  "x0": 61.49980163574219,
+  "x1": 303.9141540527344,
+  "table_id": "T37-1",
+  "pdf_page": 37,
+  "printed_page": "6-9-3",
+  "section": "06.09",
+  "subsystem": "Anti-lock Braking System (ABS)",
+  "document_version": "Issue 4, November 2008",
+  "reliability": "verify",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 0
+  }
+ },
+ {
+  "table_type": "repair_operation_time",
+  "col": 0,
+  "rows": [
+   {
+    "label": "ABS Modulator - Remove and Install",
+    "side": null,
+    "code": "06.09.AA",
+    "flags": []
+   }
+  ],
+  "warnings": [],
+  "context_heading": "Maintenance ABS Modulator - Remove and Install",
+  "y0": 128.18814086914062,
+  "y1": 168.43263244628906,
+  "x0": 33.119998931884766,
+  "x1": 164.0651092529297,
+  "table_id": "T38-1",
+  "pdf_page": 38,
+  "printed_page": "6-9-4",
+  "section": "06.09",
+  "subsystem": "Anti-lock Braking System (ABS)",
+  "document_version": "Issue 4, November 2008",
+  "reliability": "ok",
+  "find_tables_cross_check": {
+   "pymupdf_tables_on_page": 1
+  }
+ }
+]

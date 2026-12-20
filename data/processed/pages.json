@@ -1,0 +1,751 @@
+[
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 1,
+   "printed_page": "6-3-1",
+   "section": "06.00",
+   "subsystem": "Brake System",
+   "document_version": "Version 6, March 2010",
+   "flags": []
+  },
+  "n_chars": 4834,
+  "n_body_lines": 74,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Version 6, March 2010\nWorkshop Manual\n6-3-1\nBrake System (06.00)\nContents\nFront Disc Brake (06.03)........................................6-3-2\nDescription.............................................................3-2\nSpecifications..........................................................3-2\nMaintenance...........................................................3-3\nFront Brake Disc Set - Renew.................................3-3\nFront Caliper-Renew..............................................3-4\nFront Pad Kit - Renew............................................3-5\nFront Brake Hose Assembly - Renew......................3-5\nRear Disc Brakes (06.04) .......................................6-4-1\nDescription.............................................................4-1\nSpecifications..........................................................4-1\nMaintenance...........................................................4-2\nRear Brake Disc Set-Renew....................................4-2\nRH/LH Rear Caliper-Renew ...................................4-2\nRear Pad Kit-Renew...............................................4-3\nRear Brake Hose Assembly-Renew.........................4-4\nHand Brake (06.05) ...............................................6-5-1\nDescription.............................................................5-1\nSpecifications..........................................................5-1\nMaintenance...........................................................5-2\nRH/LH Handbrake Caliper-Renew .........................5-2\nHandbrake Lever Assembly-Renew ........................5-2\nHandbrake Pad Set-Renew ....................................5-2\nHandbrake Cable Assembly-Adjust.........................5-3\nHandbrake Cable Assembly-Vehicle Set-Renew .....5-3\nBrake Actuation System (06.06).............................6-6-1\nDescription.............................................................6-1\nTandem Master Cylinder........................................6-1\nSpecifications..........................................................6-1\nMaintenance...........................................................6-2\nPedal Box Assembly - Renew .................................6-2\nInstallation .............................................................6-2\nRHD-Brake Master Cylinder Assembly-Renew........6-2\nLHD-Brake Master Cylinder Assembly-Renew........6-3\nClutch Master Cylinder Assembly-Renew ...............6-3\nRH/LH Front Caliper Hose Assembly-Renew ..........6-4\nRH/LH Rear Brake Caliper Tube Assembly-Renew .6-5\nBrake Master Cylinder to Modulator Secondary \nTube Assembly-Renew...........................................6-6\nBrake Master Cylinder to Modulator Primary \nTube Assembly-Renew...........................................6-7\nRear Wheel Brake Front to Rear Tube Assembly\n-Renew..................................................................6-8\nRH Front Caliper to Modulator Tube Assembly\n-Renew..................................................................6-9\nRear Wheel Brake Tube Assembly-Renew............6-10\nDynamic Stability Control Module-Renew............6-11\nPower Brake System (06.07)..................................6-7-1\nBrake Booster .........................................................7-1\nEmergency Brake Assist..........................................7-1\nSpecifications..........................................................7-2\nMaintenance...........................................................7-2\nBrake Booster-RHD-Renew....................................7-2\nBrake Booster-LHD-Renew....................................7-2\nBrake Fluid Reservoir-Renew ................................. 7-3\nBrake Bleeding - AMDS ......................................... 7-3\nBrake Master Cylinder and Vacuum Booster\n-Renew.................................................................. 7-4\nBrake Master Cylinder-Renew................................ 7-5\nAnti-lock Braking System (ABS) (06.09).................6-9-1\nDynamic Stability Control ...................................... 9-1\nConcept ................................................................ 9-1\nSystem Overview................................................... 9-2\nOperation Summary .............................................. 9-2\nTraction Control ..................................................... 9-2\nFunctional Description........................................... 9-2\nEngine Intervention................................................ 9-3\nBrake Intervention ................................................. 9-3\nABS / DSC Circuit .................................................. 9-3\nSpecifications ......................................................... 9-3\nMaintenance ......................................................... 9-4\nABS Modulator - Remove and Install...................... 9-4\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 2,
+   "printed_page": "6-3-2",
+   "section": "06.03",
+   "subsystem": "Front Disc Brake",
+   "document_version": "Version 6, March 2010",
+   "flags": []
+  },
+  "n_chars": 1072,
+  "n_body_lines": 35,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 2,
+  "text": "Front Disc Brake (06.03)\nBrake Systems (06.00)\n6-3-2\nWorkshop Manual\nVersion 6, March 2010\nBrake Systems (06.00)\nFront Disc Brake (06.03)\nDescription\nThe front, four piston, brake caliper is attached to the \nvertical link with two bolts. The caliper is a monobloc \nassembly. The steel brake discs are ventilated and grooved. \nThey are attached to the hub by two attachment bolts.\nThe two-pairs of opposed pistons operate directly on the \nbrake pads that are installed one each side of the disc.\nSpecifications\nOils/Greases\nBrake Fluid\nCastrol Response SuperDOT 4 (Not \nsilicon based brake fluid)\nBrake discs\nFront\nBrake disc initial \nthickness\n32 mm\nBrake disc Min. \nthickness\n30 mm\nBrake Disc ‘Runout’ <70 μm measured @ 2 mm in from \nthe brake disc edge.\nBrake pads\nNew pad thickness\n9.4 mm\nMinimum lining \nthickness\n2.5 mm\nTorque Figures\nDescription\nNm.\nlb. / ft.\nBrake Hose Unions\n22\n16.5\nBrake Hose Bracket to \nBody\n9 \n6.6\nBrake Caliper to Vertical \nLink\n20 + 66°-70° 15 + 66°-70°\nHandbrake Caliper to \nVertical Link\n15 +90°-94° 11.5 + 90°-94°\nBrake Disc Screws\n10.5\n8\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 3,
+   "printed_page": "6-3-3",
+   "section": "06.03",
+   "subsystem": "Front Disc Brake",
+   "document_version": "Version 6, March 2010",
+   "flags": []
+  },
+  "n_chars": 2899,
+  "n_body_lines": 80,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Front Disc Brake (06.03)\nBrake Systems (06.00)\nVersion 6, March 2010\nWorkshop Manual\n6-3-3\nMaintenance\nFront Brake Disc Set - Renew\nRemoval\n1.\nRaise the vehicle and make it safe.\n2.\nRemove the road wheels.\n3.\nRemove the pad wear sensors.\n4.\nRemove the dust caps from the bleed nipples.\n5.\nInstall a bleed bottle.\n6.\nLoosen the bleed nipples.\n7.\nPush the pistons into calipers and tighten the bleed \nnipples.\n8.\nRemove the bleed bottle.\n9.\nInstall the dust caps on the bleed screws.\n10. Remove the brake pad retaining pins and anti-rattle \nsprings.\n11. Remove the two caliper attachment bolts from each \ncaliper.\n12. Use a cable tie to hold each caliper away.\n13. Remove the two disc attachment screws and the two \ndiscs. \nInstallation\n1.\nClean the two hubs.\n2.\nInstall the two discs.\n3.\nInstall and torque two attachment screws into each disc.\n4.\nPut each caliper in position and attach it with two new \nbolts.\n5.\nTorque the caliper attachment bolts.\n6.\nClean the calipers, pins, shims and springs.\n7.\nApply anti-seize compound to the pads, pins and shims.\n8.\nInstall the pads and shims into the caliper.\n9.\nInstall the pad retaining pins and springs into the \ncalipers. \n10. Install the pad wear sensors.\n11. Operate the brake pedal four times.\n12. Fill the brake fluid reservoir to the correct level.\n13. Install the road wheels.\n14. Lower the vehicle.\nRepair Operation Time (ROT)\nItem\nCode\nFront Brake Disc Set - Renew\n06.03.AA\nWARNING\nBRAKE FLUID IS POISONOUS.\nDO NOT DRINK THE BRAKE FLUID OR LET IT TOUCH \nYOUR SKIN OR EYES. IF YOU GET BRAKE FLUID IN \nYOUR MOUTH, GET MEDICAL AID IMMEDIATELY. \nFLUSH ALL BRAKE FLUID FROM YOUR EYES OR SKIN \nWITH WATER AND GET MEDICAL AID.\nWARNING\nDO NOT USE COMPRESSED AIR TO REMOVE BRAKE \nPAD DUST. THE DUST CAN BE DANGEROUS. ALWAYS \nUSE A VACUUM BRUSH OR THE RECOMMENDED \nBRAKE CLEANER TO REMOVE BRAKE PAD DUST. \nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. ONLY \nUSE BRAKE FLUID FROM NEW CONTAINERS WHEN \nYOU FILL THE BRAKE FLUID RESERVOIR.\nCAUTION\nDO NOT LET BRAKE FLUID TOUCH THE VEHICLE \nPAINT WORK. IF YOU DO THE PAINTWORK CAN BE \nDAMAGED. FLUSH ALL SPILLED BRAKE FLUID FROM \nTHE PAINTWORK WITH WATER.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\nTo remove the brake caliper easier, retract the caliper \npistons. When you retract the caliper pistons the brake fluid \nreservoir can overflow.\n WARNING \nALWAYS INSTALL NEW BOLTS WHEN YOU INSTALL \nTHE BRAKE CALIPER. IF YOU DO NOT THE BOLTS \nCAN BREAK AND CAUSE FAILURE OF THE BRAKE.\nWhen you install new brake pads, install a new brake pad \nwear sensor.\nWARNING\nBEFORE YOU DRIVE THE VEHICLE, OPERATE THE \nFOOT BRAKE PEDAL 2 OR 3 TIMES TO MAKE SURE \nTHAT THE FOOT BRAKE OPERATES CORRECTLY. YOU \nMUST OPERATE BRAKE CALIPER PISTONS TO CLOSE \nTHE SPACE BETWEEN THE BRAKE PADS AND THE \nDISC.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 4,
+   "printed_page": "6-3-4",
+   "section": "06.03",
+   "subsystem": "Front Disc Brake",
+   "document_version": "Version 6, March 2010",
+   "flags": []
+  },
+  "n_chars": 3459,
+  "n_body_lines": 90,
+  "n_images": 2,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 1,
+  "text": "Front Disc Brake (06.03)\nBrake Systems (06.00)\n6-3-4\nWorkshop Manual\nVersion 6, March 2010\nFront Caliper-Renew\nRemoval\n1.\nRaise the vehicle and make it safe.\n2.\nRemove the road wheel.\n3.\nRemove the pad wear sensor.\n4.\nMove the caliper pistons into to the caliper to release \nthe pads.\n5.\nRemove the brake pad retaining pins and anti-rattle \nspring.\n6.\nRemove the pads and shims from the caliper.\n7.\nDisconnect the brake hose.\n8.\nInstall sealing plugs into the open brake-pipe port of the \ncaliper and the hose to prevent contamination.\n9.\nRemove and discard the two caliper attachment bolts.\n10. Remove the caliper.\nInstallation\n1.\nClean the pads, pins, shims and the spring.\n2.\nInstall a new caliper and attach it with two new bolts.\n3.\nTorque the two caliper attachment bolts.\n4.\nApply anti-seize compound to the pads, pins and shims.\n5.\nInstall the pads and shims into the caliper.\n6.\nInstall the pad retaining pins and spring into the caliper.\n7.\nRemove the sealing plug from the brake-pipe port.\n7.1\nLoosely install the brake hose union into the caliper.\n7.2\nMake sure that the brake hose alignment line is \nstraight. Adjust the hose if necessary.\n7.3\nInstall the alignment tool (206-100).\n7.4\nUse the tool to align the hose and tighten the union \nto 22 Nm.\n7.5\nDo a check of the hose alignment again. If the hose \nis not correctly aligned, loosen the union and adjust \nthe hose. Tighten the union to 22 Nm.\n8.\nInstall the pad wear sensor.\n9.\nRemove the dust cap from the bleed nipple.\n10. Install the bleed bottle.\n11. Fill the brake fluid reservoir to the correct level.\n12. With the aid of one more person, bleed the brake \ncaliper.\n13. Remove the bleed bottle.\nRepair Operation Time (ROT)\nItem\nCode\nFront caliper-Renew\nRight\n06.03.AB\nFront caliper-Renew\nLeft\n06.03.AC\nWARNING\nBRAKE FLUID IS POISONOUS.\nDO NOT DRINK THE BRAKE FLUID OR LET IT TOUCH \nYOUR SKIN OR EYES. IF YOU GET BRAKE FLUID IN \nYOUR MOUTH, GET MEDICAL AID IMMEDIATELY. \nFLUSH ALL BRAKE FLUID FROM YOUR EYES OR SKIN \nWITH WATER AND GET MEDICAL AID.\nWARNING\nDO NOT USE COMPRESSED AIR TO REMOVE BRAKE \nPAD DUST. THE DUST CAN BE DANGEROUS. ALWAYS \nUSE A VACUUM BRUSH OR THE RECOMMENDED \nBRAKE CLEANER TO REMOVE BRAKE PAD DUST.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCAUTION\nDO NOT LET BRAKE FLUID TOUCH THE VEHICLE \nPAINT WORK. IF YOU DO THE PAINTWORK CAN BE \nDAMAGED. FLUSH ALL SPILLED BRAKE FLUID FROM \nTHE PAINTWORK WITH WATER.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb spilled brake fluid.\nTo remove the brake caliper easier, retract the caliper \npistons. When you retract the caliper pistons the brake fluid \nreservoir can overflow.\nWARNING\nDO NOT USE COMPRESSED AIR TO REMOVE BRAKE \nPAD DUST. THE DUST CAN BE DANGEROUS. ALWAYS \nUSE A VACUUM BRUSH OR THE RECOMMENDED \nBRAKE CLEANER TO REMOVE BRAKE PAD DUST.\n WARNING \nALWAYS INSTALL NEW BOLTS WHEN YOU INSTALL \nTHE BRAKE CALIPER. IF YOU DO NOT THE BOLTS \nCAN BREAK AND CAUSE FAILURE OF THE BRAKE.\nWhen you install new brake pads, install a new brake pad \nwear sensor.\nCAUTION\nMAKE SURE THAT THE ALIGNMENT LINE ON THE \nBRAKE HOSE STAYS IN A STRAIGHT LINE. IF THE \nALIGNMENT LINE IS NOT STRAIGHT, THE BRAKE \nHOSE IS TWISTED. THIS CAN CAUSE IT TO FAIL. \nCAUTION\nON LEFT AND RIGHT CALIPERS, THE BRAKE HOSE \nMUST GO TOWARDS THE FRONT OF THE CAR.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 5,
+   "printed_page": "6-3-5",
+   "section": "06.03",
+   "subsystem": "Front Disc Brake",
+   "document_version": "Version 6, March 2010",
+   "flags": []
+  },
+  "n_chars": 3528,
+  "n_body_lines": 96,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 2,
+  "text": "Front Disc Brake (06.03)\nBrake Systems (06.00)\nVersion 6, March 2010\nWorkshop Manual\n6-3-5\n14. Install the dust cap for the bleed nipple.\n15. Fill the brake fluid reservoir to the correct level.\n16. Install road wheel.\n17. Lower the vehicle.\nFront Pad Kit - Renew\nRemoval\n1.\nRaise the vehicle and make it safe.\n2.\nRemove the road wheels.\n3.\nRemove the pad wear sensors.\n4.\nRemove the dust caps from the bleed nipples .\n5.\nInstall a bleed bottle onto each bleed nipple.\n6.\nLoosen the bleed nipples and push pistons into calipers.\n7.\nTighten bleed nipples.\n8.\nRemove the bleed bottles.\n9.\nInstall the dust caps onto the bleed nipples.\n10. Remove the brake pad retaining pins and anti-rattle \nsprings.\n11. Remove the pads and shims from the calipers.\nInstallation\n1.\nClean the calipers, pins, shims and the springs.\n2.\nApply anti-seize compound to the pads, pins and shims.\n3.\nInstall the pads and shims into the caliper.\n4.\nInstall the pad retaining pins and springs into the \ncalipers.\n5.\nInstall the pad wear sensors.\n6.\nOperate the brake pedal four times.\n7.\nFill the brake fluid reservoir to the correct level.\n8.\nInstall the road wheels.\n9.\nLower the vehicle.\nFront Brake Hose Assembly - Renew\nRemoval\n1.\nRaise the vehicle and make it safe.\n2.\nRemove the applicable road wheel.\n3.\nRemove the dust cap from the bleed nipple.\n4.\nInstall a bleed bottle onto the applicable caliper.\n5.\nOpen the bleed nipple.\n6.\nPush the brake pedal approximately 60 mm and hold it \nwith a support.\n7.\nTighten the bleed nipple.\n8.\nRemove the bleed bottle.\n9.\nInstall the dust cap on the bleed nipple.\n10. Disconnect the brake hose union from the caliper.\n11. Install sealing plugs in the open ports.\n12. Remove the brake  pipe union from the hose.\n13. Remove the M6 screw that attaches the hose bracket to \nthe body.\n14. Remove the hose.\nInstallation\n1.\nPut the hose in position.\n2.\nInstall and torque the M6 screw that attaches the hose \nbracket to the body.\n3.\nInstall and torque the brake pipe union onto the hose.\nWARNING\nBEFORE YOU DRIVE THE VEHICLE, OPERATE THE \nFOOT BRAKE PEDAL 2 OR 3 TIMES TO MAKE SURE \nTHAT THE FOOT BRAKE OPERATES CORRECTLY. YOU \nMUST OPERATE BRAKE CALIPER PISTONS TO CLOSE \nTHE SPACE BETWEEN THE BRAKE PADS AND THE \nDISC.\nRepair Operation Time (ROT)\nItem\nCode\nFront Pad Kit - Renew\n06.03.AD\nWARNING\nBRAKE FLUID IS POISONOUS.\nDO NOT DRINK THE BRAKE FLUID OR LET IT TOUCH \nYOUR SKIN OR EYES. IF YOU GET BRAKE FLUID IN \nYOUR MOUTH, GET MEDICAL AID IMMEDIATELY. \nFLUSH ALL BRAKE FLUID FROM YOUR EYES OR SKIN \nWITH WATER AND GET MEDICAL AID.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCAUTION\nDO NOT LET BRAKE FLUID TOUCH THE VEHICLE \nPAINT WORK. IF YOU DO THE PAINTWORK CAN BE \nDAMAGED. FLUSH ALL SPILLED BRAKE FLUID FROM \nTHE PAINTWORK WITH WATER.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb spilled brake fluid.\nTo remove the brake caliper easier, retract the caliper \npistons. When you retract the caliper pistons the brake fluid \nreservoir can overflow.\nWARNING\nDO NOT USE COMPRESSED AIR TO REMOVE BRAKE \nPAD DUST. THE DUST CAN BE DANGEROUS. ALWAYS \nUSE A VACUUM BRUSH OR THE RECOMMENDED \nBRAKE CLEANER TO REMOVE BRAKE PAD DUST.\nWhen you install new brake pads, install a new brake pad \nwear sensor.\nRepair Operation Time (ROT)\nItem\nCode\nFront Brake Hose Assembly-Renew\nRight\n06.03.AE\nFront Brake Hose Assembly-Renew\nLeft\n06.03.AF\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 6,
+   "printed_page": "6-3-6",
+   "section": "06.03",
+   "subsystem": "Front Disc Brake",
+   "document_version": "Version 6, March 2010",
+   "flags": []
+  },
+  "n_chars": 1205,
+  "n_body_lines": 29,
+  "n_images": 2,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Front Disc Brake (06.03)\nBrake Systems (06.00)\n6-3-6\nWorkshop Manual\nVersion 6, March 2010\n4.\nRemove the sealing plugs from the port in the caliper \nand the hose.\n4.1\nLoosely install the brake hose union into the caliper.\n4.2\nMake sure that the brake hose alignment line is \nstraight. Adjust the hose if necessary.\n4.3\nInstall the alignment tool (206-100).\n4.4\nUse the tool to align the hose and tighten the union \nto 22 Nm.\n4.5\nDo a check of the hose alignment again. If the hose \nis not correctly aligned, loosen the union and adjust \nthe hose. Tighten the union to 22 Nm.\n5.\nRemove the pedal support.\n6.\nFill the brake fluid reservoir to the correct level.\n7.\nGet the aid of one more person and bleed the brake \ncaliper.\n8.\nRemove the bleed bottle.\n9.\nInstall the bleed nipple dust cap.\n10. Clean all spilled brake fluid.\n11. Fill the brake fluid reservoir to the correct level.\n12. Install the road wheel.\n13. Lower the vehicle.\nCAUTION\nMAKE SURE THAT THE ALIGNMENT LINE ON THE \nBRAKE HOSE STAYS IN A STRAIGHT LINE. IF THE \nALIGNMENT LINE IS NOT STRAIGHT, THE BRAKE \nHOSE IS TWISTED. THIS CAN CAUSE IT TO FAIL. \nCAUTION\nON LEFT AND RIGHT CALIPERS, THE BRAKE HOSE \nMUST GO TOWARDS THE FRONT OF THE CAR.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 7,
+   "printed_page": "6-4-1",
+   "section": "06.04",
+   "subsystem": "Rear Disc Brakes",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 989,
+  "n_body_lines": 30,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 1,
+  "text": "Rear Disc Brakes (06.04)\nBrake system (06.00)\nMay 2007\nWorkshop Manual\n6-4-1\nBrake system (06.00)\nRear Disc Brakes (06.04)\nDescription\nThe rear, four piston, brake caliper is bolted directly to the vertical link by two bolts. The caliper is a monobloc assembly. \nThe steel brake discs are ventilated and grooved. They are secured to the hub by two retaining bolts.\nSpecifications\n06-04-001\nCaliper Bolt\nRear Caliper\nBrake Hose Assy\nBrake Pad Kit\nBrake Pad Sensor Assy\nRear Brake Disc Shield\nGrooved Brake Disc\nOils/Greases\nBrake Fluid\nCastrol Response Super DOT 4 (Not \nsilicon based brake fluid)\nBrake discs\nBrake disc initial thickness 28.0 mm\nBrake disc Min. thickness\n26.0 mm\nBrake Disc ‘Runout’\n<70 mm measured @ 2 mm \nin from the brake disc edge.\nBrake pads\nMinimum lining thickness 2.5\nTorque Figures\nDescription\nNm.\nlb. / ft.\nBrake hose unions\n22\n16.5\nService brake Caliper to \nVertical Link\n20 + 66°-70° 15 + 66°-70°\nHandbrake Caliper to \nVertical Link\n15 + 90°-94° 11.5 + 90°-94°\n",
+  "diagram_text_sample": [
+   "06-04-001"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 8,
+   "printed_page": "6-4-2",
+   "section": "06.04",
+   "subsystem": "Rear Disc Brakes",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 3497,
+  "n_body_lines": 98,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 2,
+  "text": "Rear Disc Brakes (06.04)\nBrake system (06.00)\n6-4-2\nWorkshop Manual\nMay 2007\nMaintenance\nRear Brake Disc Set-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel/s\n3.\nRemove pad wear sensors.\n4.\nRemove bleed nipple dust caps.\n5.\nFit bleed bottle.\n6.\nLoosen bleed nipples, push pistons into Calipers, tighten \nbleed nipples.\n7.\nRemove bleed bottle.\n8.\nFit bleed screw dust caps.\n9.\nRemove brake pad retaining pins and anti-rattle springs.\n10. Remove Caliper bolts (x4) and tie Caliper aside. \n11. Remove handbrake Caliper bolts (x4) and tie Calipers \naside. \n12. Remove retaining screws (x4) and discs. \nInstallation\n1.\nClean hubs.\n2.\nInstall discs and retaining screws.\n3.\nInstall Calipers and retaining bolts.\n4.\nInstall handbrake Calipers (bolts x4). \n5.\nClean components (Calipers, pins, shims, springs)\n6.\nApply anti-seize compound to pads, pins and shims.\n7.\nInstall pads and shims to Caliper.\n8.\nInstall retaining pad pins and springs to Calipers. \n9.\nInstall pad wear sensors.\n10. Pump brake pedal.\n11. Top-up brake fluid.\n12. Install road wheel/s\n13. Lower vehicle on ramp.\nRH/LH Rear Caliper-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel/s\n3.\nRemove pad wear sensor.\n4.\nEase Caliper pistons to release pads.\n5.\nRemove brake pad retaining pins and anti-rattle spring.\n6.\nRemove pads and shims from Caliper.\n7.\nRemove brake hose (cap and plug open orifices).\n8.\nRemove Caliper bolts (x2) and Caliper.\nRepair Operation Time (ROT)\nItem\nCode\nRear Brake Disc Set-Renew\n06.04.AA\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINER.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\nTo allow easier removal of the brake Caliper, retract the \nCaliper pistons. Retracting the Caliper pistons may cause the \nbrake fluid reservoir to overflow.\nWARNING\nALWAYS USE A VACUUM BRUSH OR AQUEOUS \nBRAKE CLEANER TO REMOVE BRAKE DUST. NEVER \nUSE COMPRESSED AIR.\nWhen installing new brake pads, install a new brake pad \nwear sensor.\nWARNING\nBEFORE MOVING OFF, PUMP THE FOOT BRAKE 2 OR \n3 TIMES TO ENSURE THE FOOT BRAKE WORKS \nCORRECTLY. BRAKE CALIPER PISTONS MAY REQUIRE \nTRAVEL TO CONTACT THE BRAKE PADS AND DISC.\nRepair Operation Time (ROT)\nItem\nCode\nRear Caliper-Renew\nRH\n06.04.AB\nRear Caliper-Renew\nLH\n06.04.AC\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINER.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 9,
+   "printed_page": "6-4-3",
+   "section": "06.04",
+   "subsystem": "Rear Disc Brakes",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 3007,
+  "n_body_lines": 86,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Rear Disc Brakes (06.04)\nBrake system (06.00)\nMay 2007\nWorkshop Manual\n6-4-3\nInstallation\n1.\nClean components (pads, pins, shims, spring)\n2.\nInstall new Caliper and secure bolts (x2) (torque).\n3.\nApply anti-seize compound to pads, pins and shims.\n4.\nInstall pads and shims to Caliper.\n5.\nInstall retaining pins and spring to Caliper. \n6.\nInstall brake pipe (torque).\n7.\nInstall pad wear sensor.\n8.\nRemove bleed nipple dust cap.\n9.\nFit bleed bottle.\n10. Top-up brake fluid.\n11. Bleed brake Caliper with assistance.\n12. Install bleed nipple dust caps.\n13. Remove bleed bottle.\n14. Top-up brake fluid.\n15. Install road wheel/s\n16. Lower vehicle on ramp.\nRear Pad Kit-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel/s\n3.\nRemove pad wear sensors.\n4.\nRemove bleed nipple dust caps.\n5.\nFit bleed bottle.\n6.\nLoosen bleed nipples, push pistons into Calipers, tighten \nbleed nipples.\n7.\nRemove bleed bottle.\n8.\nFit bleed nipple dust caps\n9.\nRemove brake pad retaining pins and anti-rattle springs.\n10. Remove pads and shims from Calipers.\nInstallation\n1.\nClean components (Calipers, pins, shims, springs)\n2.\nApply anti-seize compound to pads, pins and shims.\n3.\nInstall pads and shims to Caliper.\n4.\nInstall retaining pad pins and springs to Calipers\n5.\nInstall pad wear sensors.\n6.\nPump brake pedal.\n7.\nTop-up brake fluid.\n8.\nInstall road wheel/s\n9.\nLower vehicle on ramp.\nWARNING\nALWAYS USE A VACUUM BRUSH OR AQUEOUS \nBRAKE CLEANER TO REMOVE BRAKE DUST. NEVER \nUSE COMPRESSED AIR.\nWhen installing new brake pads, install a new brake pad \nwear sensor.\nWhen bleeding a brake Caliper, always bleed the inner \nbleed screw first, followed by the outer bleed screw, then \nbleed the inner bleed screw once again.\nWARNING\nBEFORE MOVING OFF, PUMP THE FOOT BRAKE 2 OR \n3 TIMES TO ENSURE THE FOOT BRAKE WORKS \nCORRECTLY. BRAKE CALIPER PISTONS MAY REQUIRE \nTRAVEL TO CONTACT THE BRAKE PADS AND DISC.\nRepair Operation Time (ROT)\nItem\nCode\nRear Pad Kit-Renew\n06.04.AD\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINER.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\nWARNING\nALWAYS USE A VACUUM BRUSH OR AQUEOUS \nBRAKE CLEANER TO REMOVE BRAKE DUST. NEVER \nUSE COMPRESSED AIR.\nWhen installing new brake pads, install a new brake pad \nwear sensor.\nWARNING\nBEFORE MOVING OFF, PUMP THE FOOT BRAKE 2 OR \n3 TIMES TO ENSURE THE FOOT BRAKE WORKS \nCORRECTLY. BRAKE CALIPER PISTONS MAY REQUIRE \nTRAVEL TO CONTACT THE BRAKE PADS AND DISC.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 10,
+   "printed_page": "6-4-4",
+   "section": "06.04",
+   "subsystem": "Rear Disc Brakes",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2061,
+  "n_body_lines": 58,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 1,
+  "text": "Rear Disc Brakes (06.04)\nBrake system (06.00)\n6-4-4\nWorkshop Manual\nMay 2007\nRear Brake Hose Assembly-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel/s\n3.\nRemove bleed nipple dust caps.\n4.\nFit bleed bottle to RHR/LHR Caliper, open bleed nipples \n(x1).\n5.\nFit bleed bottle to RHF/LHF Caliper, open bleed nipples \n(x1).\n6.\nDepress brake pedal >60 mm and secure with support.\n7.\nTighten RHF/LHR bleed nipple, remove bleed bottle \nand fit dust cap.\n8.\nTighten RHR/LHR bleed nipple, remove bleed bottle.\n9.\nRemove clips (x3) wear indicator harness to brake hose.\n10. Remove brake hose from Caliper (cap and plug open \norifices).\n11. Remove brake union from hose.\n12. Remove hose C-clip and remove hose.\nInstallation\n1.\nInstall hose C-clip and hose.\n2.\nInstall brake union to hose (torque).\n3.\nInstall brake pipe to Caliper (torque) using alignment \ntool (206-100).\n4.\nRemove pedal support.\n5.\nTop-up brake fluid.\n6.\nBleed brake Caliper with assistance.\n7.\nRemove bleed bottle.\n8.\nFit bleed nipple dust caps.\n9.\nClean off excess fluid.\n10. Top-up brake fluid.\n11. Install road wheel/s\n12. Lower vehicle on ramp.\nRepair Operation Time (ROT)\nItem\nCode\nRear Brake Hose Assembly-Renew\nRH\n06.04.AE\nRear Brake Hose Assembly-Renew\nLH\n06.04-AF\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 11,
+   "printed_page": "6-5-1",
+   "section": "06.05",
+   "subsystem": "Hand Brake",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 1183,
+  "n_body_lines": 26,
+  "n_images": 1,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 1,
+  "text": "Hand Brake (06.05)\nBrake Systems (06.00)\nMay 2007\nWorkshop Manual\n6-5-1\nBrake Systems (06.00)\nHand Brake (06.05)\nDescription\nThe handbrake control lever is located on the outside of the drivers seat and brakes the rear road wheels through a cable \nsystem and two mechanical handbrake Calipers. Handbrake pads are applied by the mechanical brake Calipers (x2), one \nacting on each rear road wheel brake disc. The Calipers are bolted to the vertical links. Return springs on each Caliper \nretract the pads when the parking brake is released.\nWear in the parking brake pads is compensated for automatically by a mechanism within the calipers. Cable stretch is \ncompensated by cable adjusters.\nA handbrake switch is wired normally closed. The switch is held open whilst the handbrake is ‘off’ and closes when the \nhandbrake is applied. The handbrake warning lamp on the instrument panel is illuminated when the handbrake is applied.\nSpecifications\n06-05-001\nUnlock\nButton\nHandbrake\nLever\nTrunnion\nHandbrake Cable\nStop Assembly\nHandbrake Caliper\n& Pad Assy\nBrake pads\nMinimum lining thickness\n2mm\nTorque Figures\nDescription\nNm.\nlb. / ft.\nBrake Caliper to Vertical Link\n15 + 92°\n11.5 + 92°\n",
+  "diagram_text_sample": [
+   "06-05-001"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 12,
+   "printed_page": "6-5-2",
+   "section": "06.05",
+   "subsystem": "Hand Brake",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2690,
+  "n_body_lines": 79,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 3,
+  "text": "Hand Brake (06.05)\nBrake Systems (06.00)\n6-5-2\nWorkshop Manual\nMay 2007\nMaintenance\nRH/LH Handbrake Caliper-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel/s.\n3.\nEnsure handbrake lever is fully released.\n4.\nRelease handbrake adjustment (both sides).\n5.\nRelease inner cable eyelet from lever, compress ring clip \n(special tool) and remove cable (see Fig. 1).\n6.\nRemove brake pad retaining pins and anti-rattle spring.\n7.\nRemove pads and shims from Caliper.\n8.\nRemove Caliper bolts (x2) and Caliper.\nInstallation\n1.\nClean pads, pins and spring.\n2.\nInstall new Caliper, secure bolts (x2) and tighten.\n3.\nApply anti-seize compound to pads, pins and shims.\n4.\nInstall pads into Caliper.\n5.\nInstall retaining pins and spring to Caliper.\n6.\nOperate lever on Caliper until pads contact disc.\n7.\nInstall cable to Caliper.\n8.\nAdjust handbrake cable (see Workshop Manual \nprocedure 06.05.DC Handbrake Cable Assembly - \nRenew).\n9.\nInstall road wheel/s.\n10. Lower vehicle on ramp.\nHandbrake Lever Assembly-Renew\nRemoval\n1.\nRemove driver's seat (see Workshop Manual procedure \n01.10.AB Seat Assembly - Front - LH - Remove for \nAccess and Refit).\n2.\nRaise vehicle on ramp.\n3.\nRemove road wheel/s.\n4.\nRelease handbrake adjustment (both sides).\n5.\nRemove warning light switch Lucar connection.\n6.\nRemove handbrake lever bracket (4 x bolts).\n7.\nRemove clevis pin and clip from lever.\nInstallation\n1.\nInstall cable to lever.\n2.\nInstall lever to body (bolts x4) and tighten).\n3.\nConnect warning light switch Lucar connection.\n4.\nInstall driver's seat (see Workshop Manual procedure \n01.10.AB Seat Assembly - Front - LH - Remove for \nAccess and Refit).\n5.\nAdjust handbrake cable (see Workshop Manual \nprocedure 06.05.DC Handbrake Cable Assembly - \nRenew).\nHandbrake Pad Set-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel/s.\n3.\nEnsure handbrake lever is fully released.\n4.\nRelease handbrake adjustment (both sides).\n5.\nRemove brake pad retaining pins and anti-rattle spring.\n6.\nRemove pads from Caliper.\nRepair Operation Time (ROT)\nItem\nCode\nHandbrake Caliper-Renew\nRH\n06.05.AB\nHandbrake Caliper-Renew\nLH\n06.05.BB\nFig. 1\nWARNING\nALWAYS USE A VACUUM BRUSH OR AQUEOUS \nBRAKE CLEANER TO REMOVE BRAKE DUST. NEVER \nUSE COMPRESSED AIR.\n06-05-002\nWARNING\nBEFORE MOVING OFF, OPERATE THE HANDBRAKE 2 \nOR 3 TIMES TO ENSURE THE HANDBRAKE WORKS \nCORRECTLY. HANDBRAKE CALIPER PISTONS MAY \nREQUIRE TRAVEL TO CONTACT THE BRAKE PADS \nAND DISC.\nRepair Operation Time (ROT)\nItem\nCode\nHandbrake Lever Assembly-Renew\n06.05.CB\nRepair Operation Time (ROT)\nItem\nCode\nHandbrake Pad Set-Renew\n06.05.DB\nWARNING\nALWAYS USE A VACUUM BRUSH OR AQUEOUS \nBRAKE CLEANER TO REMOVE BRAKE DUST. NEVER \nUSE COMPRESSED AIR.\n",
+  "diagram_text_sample": [
+   "06-05-002"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 13,
+   "printed_page": "6-5-3",
+   "section": "06.05",
+   "subsystem": "Hand Brake",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2582,
+  "n_body_lines": 72,
+  "n_images": 3,
+  "n_diagram_text": 2,
+  "n_pymupdf_tables": 2,
+  "text": "Hand Brake (06.05)\nBrake Systems (06.00)\nMay 2007\nWorkshop Manual\n6-5-3\n7.\nRemove Calipers bolts (x4) and move Caliper aside.\nInstallation\n1.\nClean pins, springs, Caliper slide pins and pistons.\n2.\nRetract pistons into Calipers.\n3.\nInstall Calipers and bolts (x2) to knuckles and tighten.\n4.\nApply anti-seize compound to pads, pins, and slide pins.\n5.\nInstall pads into Caliper.\n6.\nInstall retaining pins and springs to Caliper.\n7.\nOperate lever on Caliper until pads contact discs.\n8.\nAdjust handbrake cable (see Workshop Manual \nprocedure 06.05.DC Handbrake Cable Assembly - \nRenew).\n9.\nInstall road wheel/s.\n10. Lower vehicle on ramp.\nHandbrake Cable Assembly-Adjust\n1.\nEnsure handbrake is fully released.\n2.\nRaise vehicle on ramp.\n3.\nCheck condition of handbrake cable.\n4.\nRelease handbrake cable adjustment (both sides).\n5.\nAdjust cable equally at each Caliper to achieve 4 clicks \nat lever.\n6.\nCheck handbrake is not binding.\n7.\nLower vehicle on ramp.\n8.\nEnsure warning light is off when handbrake lever is \nreleased.\n9.\nEnsure for correct operation of handbrake.\nHandbrake Cable Assembly-Vehicle Set-\nRenew\nRemoval\n1.\nRemove driver's seat (see Workshop Manual procedure \n01.10.AB Seat Assembly - Front - LH - Remove for \nAccess and Refit).\n2.\nRaise vehicle on ramp.\n3.\nRemove road wheel/s.\n4.\nRemove exhaust rear silencer box (see Workshop \nManual procedure 09.00.KB Silencer and Bypass Valve \nAssembly - Renew).\n5.\nRemove rear heat shield bolts (x4) and clips (x2).\n6.\nRelease cable adjustments (both sides).\n7.\nRemove handbrake bracket to access clevis pin and clip \nand disconnect from lever (see Workshop Manual \nprocedure 06.05.CB Handbrake Lever Assembly - \nRenew).\n8.\nUnclip cable in the cabin.\n9.\nRemove screws (x4) from cable clips and unclip \ngrommet from body clip (see Fig. 1).\n10. Withdraw cable from body.\n11. Release inner cable eyelets from Caliper levers, \ncompress ring clip and remove cable (see Fig. 2).\nAlways replace handbrake pads in axle sets.\nWARNING\nBEFORE MOVING OFF, OPERATE THE HANDBRAKE 2 \nOR 3 TIMES TO ENSURE THE HANDBRAKE WORKS \nCORRECTLY. HANDBRAKE CALIPER PISTONS MAY \nREQUIRE TRAVEL TO CONTACT THE BRAKE PADS \nAND DISC.\nRepair Operation Time (ROT)\nItem\nCode\nHandbrake Cable Assembly-Adjust\n06.05.DC\nRepair Operation Time (ROT)\nItem\nCode\nHandbrake Cable Assembly-Renew\n06.05.DD\nWARNING\nTO AVOID PERSONAL INJURY, I.E. SEVERE BURNS TO \nTHE SKIN, ALLOW EXHAUST SYSTEM TO COOL \nDOWN BEFORE REMOVING EXHAUST SYSTEM \nCOMPONENTS.\nCaution\nDo Not attempt to disconnect the handbrake cables \nfrom the equaliser unit.\nFig. 1\nFig. 2\n06-05-003\n06-05-002\n",
+  "diagram_text_sample": [
+   "06-05-003",
+   "06-05-002"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 14,
+   "printed_page": "6-5-4",
+   "section": "06.05",
+   "subsystem": "Hand Brake",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 1157,
+  "n_body_lines": 30,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Hand Brake (06.05)\nBrake Systems (06.00)\n6-5-4\nWorkshop Manual\nMay 2007\n12. Remove cable from subframe.\nInstallation\n1.\nInstall cable into body.\n2.\nConnect cable to handbrake lever and install handbrake \nlever (see Workshop Manual procedure 06.05.CB \nHandbrake Lever Assembly - Renew).\n3.\nClip cable in cabin\n4.\nInstall cable to subframe (bolts x4).\n5.\nInstall heat shield bolts (x4) and clips (x2).\n6.\nInstall exhaust rear silencer box (see Workshop Manual \nprocedure 09.00.KB Silencer and Bypass Valve \nAssembly - Renew).\n7.\nInstall cable to Calipers.\n8.\nInstall driver's seat (see Workshop Manual procedure \n01.10.AB Seat Assembly - Front - LH - Remove for \nAccess and Refit).\n9.\nAdjust handbrake cable (see Workshop Manual \nprocedure 06.05.DC Handbrake Cable Assembly - \nRenew).\n10. Install road wheel/s.\n11. Lower vehicle on ramp.\nEnsure that the handbrake lever is fully released.\nWARNING\nBEFORE MOVING OFF, OPERATE THE HANDBRAKE 2 \nOR 3 TIMES TO ENSURE THE HANDBRAKE WORKS \nCORRECTLY. HANDBRAKE CALIPER PISTONS MAY \nREQUIRE TRAVEL TO CONTACT THE BRAKE PADS \nAND DISC.\nIf the handbrake pads are binding, a squeal will be emitted \nfrom the rear brakes.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 15,
+   "printed_page": "6-6-1",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 1420,
+  "n_body_lines": 32,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-1\nBrake System (06.00)\nBrake Actuation System (06.06)\nDescription\nTandem Master Cylinder\nThe short-stroke tandem master-cylinder controls two \nseparate brake circuits which are jointly activated by the \nbrake pedal. In the event of a major leak in one system, the \nother will still function. The two systems are supplied by a \ncommon brake fluid reservoir.\nA pressure sensor attached to the master-cylinder provides \nthe ABS / DSC module with brake pressure information. This \ninformation informs the system how hard the driver is \nbraking and is used as an aid for the ABS / DSC to achieve \naccurate brake pressure control.\nBrake Fluid Reservoir\nThe brake fluid reservoir is mounted directly on the tandem \nmaster cylinder and secured with a pin. Two stub pipes, on \nthe base of the reservoir, locate into the primary and \nsecondary chambers of the tandem master cylinder.\nAn integral fluid-level switch is incorporated in the reservoir. \nIf the brake fluid level is low, the brake warning lamp in the \nDriver Information Module (DIM) will illuminate and ‘LOW \nBRAKE FLUID’ will be displayed in the message center right.\nSpecifications\nOils/Greases\nBrake Fluid\nCastrol Response Super Dot 4\nTorque Figures\nDescription\nNm.\nMaster Cylinder Mount\n25 (+/- 4)\nBrake Pipe Unions\n17\nBrake fluid reservoir securing pin\n4\nPressure Sensor\n35 (+/- 2)\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 16,
+   "printed_page": "6-6-2",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 3092,
+  "n_body_lines": 85,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 2,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-2\nWorkshop Manual\nMay 2007\nMaintenance\nPedal Box Assembly - Renew\n1.\nRemove front seat (see Workshop Manual procedure \n01.10.AB Seat Assembly - Front - RH - Remove for \nAccess and Refit).\n2.\nDisconnect multiplug from stop lamp switch (see Fig. 1).\n3.\nRemove clip clevis pin from brake pedal. Collect wavy \nwasher.\n4.\nRemove clip clevis pin from clutch pedal.\n5.\nRemove nuts (x2) securing clutch master cylinder to \npedal box.\n6.\nRemove nuts (x4) securing brake booster assembly to \npedal box.\n7.\nRelease main harness clips (x2) from pedal box.\n8.\nRemove bolts (x3) securing pedal box to bulkhead.\n9.\nRemove pedal box assembly.\n10. Remove stop lamp switch.\n11. Remove and discard O-ring seal from clutch master \ncylinder.\nInstallation\n1.\nInstall new O-ring seal to clutch master cylinder.\n2.\nInstall stop lamp switch in pedal box.\n3.\nInstall pedal box assembly, install bolts (x3). Do not \ntorque tighten at this stage.\n4.\nPosition brake booster, install and torque tighten nuts \n(x4).\n5.\nTorque tighten pedal box bolts (x3).\n6.\nPosition clutch master cylinder, install and torque \ntighten nuts (x2).\n7.\nSecure main harness to pedal box with clips (x2)\n8.\nInstall brake pedal clevis pin, wavy washer and retaining \nclip.\n9.\nInstall clutch pedal clevis pin, and retaining clip.\n10. Connect multiplug to stop lamp switch.\n11. Install front seat (see Workshop Manual procedure \n01.10.AB Seat Assembly - Front - RH - Remove for \nAccess and Refit).\nRHD-Brake Master Cylinder Assembly-\nRenew\nRemoval\n1.\nRemove reservoir cap.\n2.\nRemove fluid in reservoir (syringe).\n3.\nPosition cloth to absorb spillage.\n4.\nDisconnect level indicator multiplug.\n5.\nDisconnect pressure sensor multiplug.\n6.\nRemove clutch cylinder feed pipe.\n7.\nRemove brake pipe union (x2).\n8.\nRemove master cylinder from servo (nuts x2).\nInstallation\n1.\nInstall O-ring.\n2.\nInstall master cylinder to servo (nuts x 2) (torque).\n3.\nInstall clutch cylinder feed pipe.\n4.\nConnect pressure switch multiplug.\n5.\nInstall brake pipe unions (x2 torque).\n6.\nConnect level indicator multiplug.\nRepair Operation Time (ROT)\nItem\nCode\nPedal Box Assembly-Renew\n06.06.AB\nFig. 1\nA0606129\nRepair Operation Time (ROT)\nItem\nCode\nBrake Master Cylinder Assembly-\nRenew\nRHD 06.06.EB\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": [
+   "A0606129"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 17,
+   "printed_page": "6-6-3",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 3701,
+  "n_body_lines": 104,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 2,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-3\n7.\nFill reservoir.\n8.\nBleed Brakes (see Workshop Manual procedure \n06.06.AD Pad Kit - Manual Brake and Clutch Pedal - \nRenew).\nLHD-Brake Master Cylinder Assembly-\nRenew\nRemoval\n1.\nRemove corner cross brace.\n2.\nMove expansion tank aside for access (bolt x1, nut x1, \nhose clips x2, multiplug x1).\n3.\nDisconnect clutch reservoir feed pipe.\n4.\nDisconnect multiplugs (x2).\n5.\nDisconnect brake pipes from master cylinder (move \naside).\n6.\nRemove reservoir holding screw for access to master \ncylinder retaining nut.\n7.\nRemove master cylinder from booster (nuts x2).\nInstallation\n1.\nOn new master cylinder - Remove reservoir holding \nscrew for access to master cylinder retaining nut.\n2.\nInstall master cylinder to booster (nuts x2).\n3.\nInstall reservoir holding screw for access to master \ncylinder retaining nut.\n4.\nConnect brake pipes to master cylinder.\n5.\nConnect clutch reservoir feed pipe.\n6.\nConnect multiplugs (x2).\n7.\nInstall expansion tank aside (bolt x1, nut x1, hose clips \nx2, multiplug x1).\n8.\nInstall corner cross brace (torque) (only fully tighten \nwhen vehicle on level floor).\n9.\nBleed Brakes (see Workshop Manual procedure \n06.06.AD Pad Kit - Manual Brake and Clutch Pedal - \nRenew).\n10. Top-up coolant.\nClutch Master Cylinder Assembly-Renew\nRemoval\n1.\nMove drivers seat fully rearward.\n2.\nRemove clevis pin and clip. \n3.\nRemove cylinder securing nuts (x2).\n4.\nRemove fluid (syringe) from brake master cylinder to \nbelow clutch level.\n5.\nRemove corner cross brace.\n6.\nMove expansion tank aside for access (bolt x1, nut x1, \nhose clips x2, multiplug x1).\n7.\nDisconnect clutch reservoir feed pipe.\n8.\nDisconnect clutch pipe quick fit (pull clip back) and \nmove aside.\n9.\nRemove cylinder assembly. \n10. Remove and discard O-ring seal from master cylinder.\n11. Split components\n12. Remove pipe from cylinder (mark position).\nRepair Operation Time (ROT)\nItem\nCode\nBrake Master Cylinder Assembly-\nRenew\nLHD 06.07.EA\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nRepair Operation Time (ROT)\nItem\nCode\nClutch Master Cylinder Assembly-\nRenew\n06.06.AE\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nPlace an absorbent cloth around the brake fluid reservoir \nfiller neck to absorb any possible brake fluid spillage.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 18,
+   "printed_page": "6-6-4",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2977,
+  "n_body_lines": 79,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 2,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-4\nWorkshop Manual\nMay 2007\n13. Re-fit components\n14. Install pipe to cylinder.\nInstallation\n1.\nInstall new O-ring seal on master cylinder.\n2.\nInstall cylinder assembly.\n3.\nConnect pipe to master cylinder (quickfit).\n4.\nConnect clutch reservoir feed pipe.\n5.\nInstall expansion tank aside (bolt x1, nut x1, hose clips \nx2, multiplug x1).\n6.\nInstall corner cross brace (torque) (only fully tighten \nwhen vehicle on level floor).\n7.\nInstall cylinder retaining nuts (x2) (torque). \n8.\nInstall clevis pin and clip. \n9.\nBleed clutch system (see Workshop Manual procedure \n08.00.AF - Clutch Hydraulic System - Bleed).\n10. Top-up coolant.\nRH/LH Front Caliper Hose Assembly-\nRenew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel(s).\n3.\nRemove RH/LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.GB Wheel Arch \nLiner - Front - RH/LH - Renew).\n4.\nRemove bleed nipple dust caps.\n5.\nPosition bleed container, connect bleed hose to RHR/\nLHR Caliper, open bleed nipples (x1).\n6.\nPosition bleed container, connect bleed hose to RHF/\nLHF Caliper, open bleed nipples (x1).\n7.\nDepress brake pedal >60 mm and secure with support.\n8.\nTighten RHR/LHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n9.\nTighten RHF/LHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n10. Loosen and disconnect RH/LH front brake tube union \nfrom in line connector (see Fig. 1 - RHS shown).\n11. Loosen and disconnect RH/LH front brake tube union \nfrom hose connection.\n12. Release brake tube from clips (x2), remove brake tube.\nInstallation\n1.\nInstall brake tube, connect unions, secure brake tube in \nclips (x2), torque tighten unions.\n2.\nInstall RH/LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.GB Wheel Arch \nLiner - Front - RH/LH - Renew).\n3.\nRemove pedal support.\n4.\nTop-up brake fluid.\n5.\nBleed brake Caliper with assistance.\n6.\nRemove bleed bottle.\n7.\nInstall bleed nipple dust caps.\n8.\nClean off excess fluid.\n9.\nTop-up brake fluid.\n10. Install road wheel(s)).\n11. Lower vehicle on ramp.\nRepair Operation Time (ROT)\nItem\nCode\nFront Caliper Hose Assembly-Renew\nRH\n06.06.BA\nFront Caliper Hose Assembly-Renew\nLH\n06.06.BB\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nFig. 1\nA0606125\n",
+  "diagram_text_sample": [
+   "A0606125"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 19,
+   "printed_page": "6-6-5",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2206,
+  "n_body_lines": 62,
+  "n_images": 3,
+  "n_diagram_text": 2,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-5\nRH/LH Rear Brake Caliper Tube \nAssembly-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel(s).\n3.\nRemove bleed nipple dust caps.\n4.\nFit bleed bottle to RHR/LHR Caliper, open bleed nipples \n(x1).\n5.\nFit bleed bottle to RHF/LHF Caliper, open bleed nipples \n(x1).\n6.\nDepress brake pedal >60 mm and secure with support.\n7.\nTighten RHF bleed nipple, remove bleed bottle and fit \ndust cap.\n8.\nTighten RHR/LHR bleed nipple, remove bleed bottle.\n9.\nRemove screws (x5) securing LH/RH rear wheel arch \nliner to body.\n10. Ease wheel arch liner downwards to access brake tube \nunion (see Fig. 1 - RHS shown).\n11. Loosen and disconnect brake tube unions from LH/RH \nin line connection and RH brake hose connection (see \nFig. 2- LHS shown).\n12. Release brake tube from clips (x5) on subframe.\n13. Manoeuvre and remove brake tube.\nInstallation\n1.\nInstall brake tube, connect unions (x2), secure brake \ntube in clips (x5). Torque tighten unions.\n2.\nPosition wheel arch liner, install and tighten screws (x5).\n3.\nRemove pedal support.\n4.\nTop-up brake fluid.\n5.\nBleed brake Caliper with assistance.\nRepair Operation Time (ROT)\nItem\nCode\nRear Brake Caliper Tube Assembly-\nRenew\n06.06.BD\nRear Brake Caliper Tube Assembly-\nRenew\n06.06.BE\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\n \nFig. 1\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n \nFig. 2\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nA0606122\nA0606123\n",
+  "diagram_text_sample": [
+   "A0606122",
+   "A0606123"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 20,
+   "printed_page": "6-6-6",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2427,
+  "n_body_lines": 67,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 0,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-6\nWorkshop Manual\nMay 2007\n6.\nRemove bleed bottle.\n7.\nFit bleed nipple dust caps.\n8.\nClean off excess fluid.\n9.\nTop-up brake fluid.\n10. Install road wheel/s\n11. Lower vehicle on ramp.\nBrake Master Cylinder to Modulator \nSecondary Tube Assembly-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel(s).\n3.\nRemove LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.BC Wheel Arch \nLiner - Front - LH - Renew).\n4.\nRemove bleed nipple dust caps.\n5.\nPosition bleed container, connect bleed hose to LHR \nCaliper, open bleed nipples (x1).\n6.\nPosition bleed container, connect bleed hose to LHF \nCaliper, open bleed nipples (x1).\n7.\nDepress brake pedal >60 mm and secure with support.\n8.\nTighten LHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n9.\nTighten LHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n10. Loosen and disconnect brake tube union from \nmodulator (see Fig. 1).\n11. Loosen and disconnect brake tube union from master \ncylinder.\n12. Remove brake tube.\nInstallation\n1.\nInstall brake tube, connect and torque tighten unions.\n2.\nInstall LH front wheel arch liner (see Workshop Manual \nprocedure 01.02.FB/01.02.BC Wheel Arch Liner - Front \n- LH - Renew).\n3.\nRemove pedal support.\n4.\nTop-up brake fluid.\n5.\nBrake bleed (see Workshop Manual procedure \n06.07.DD Brake Hydraulic System - Flush/Refill/Bleed).\n6.\nInstall road wheel(s)).\n7.\nLower vehicle on ramp.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Master Cylinder to Modulator \nSecondary Tube Assembly-Renew\nLHD 06.06.BF\nBrake Master Cylinder to Modulator \nPrimary Tube Assembly-Renew\nRHD 06.06.CF\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n \nFig. 1\nA0606126\n",
+  "diagram_text_sample": [
+   "A0606126"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 21,
+   "printed_page": "6-6-7",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2264,
+  "n_body_lines": 61,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-7\nBrake Master Cylinder to Modulator \nPrimary Tube Assembly-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel(s).\n3.\nRemove LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.BC Wheel Arch \nLiner - Front - LH - Renew).\n4.\nRemove bleed nipple dust caps.\n5.\nPosition bleed container, connect bleed hose to LHR \nCaliper, open bleed nipples (x1).\n6.\nPosition bleed container, connect bleed hose to LHF \nCaliper, open bleed nipples (x1).\n7.\nDepress brake pedal >60 mm and secure with support.\n8.\nTighten LHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n9.\nTighten LHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n10. Loosen and disconnect brake tube union from \nmodulator (see Fig. 1).\n11. Loosen and disconnect brake tube union from master \ncylinder.\n12. Remove brake tube.\nInstallation\n1.\nInstall brake tube, connect and torque tighten unions.\n2.\nInstall LH front wheel arch liner (see Workshop Manual \nprocedure 01.02.FB/01.02.BC Wheel Arch Liner - Front \n- LH - Renew).\n3.\nRemove pedal support.\n4.\nTop-up brake fluid.\n5.\nBrake bleed (see Workshop Manual procedure \n06.07.DD Brake Hydraulic System - Flush/Refill/Bleed).\n6.\nInstall road wheel(s)).\n7.\nLower vehicle on ramp.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Master Cylinder to Modulator \nPrimary Tube Assembly-Renew\nLHD 06.06.BG\nBrake Master Cylinder to Modulator \nPrimary Tube Assembly-Renew\nRHD 06.06.CG\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nFig. 1\nA0606126\n",
+  "diagram_text_sample": [
+   "A0606126"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 22,
+   "printed_page": "6-6-8",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2663,
+  "n_body_lines": 71,
+  "n_images": 3,
+  "n_diagram_text": 2,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-8\nWorkshop Manual\nMay 2007\nRear Wheel Brake Front to Rear Tube \nAssembly-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove RH/LH front and rear road wheel(s).\n3.\nRemove RH/LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.GB Wheel Arch \nLiner - Front - LH - Renew).\n4.\nRemove bleed nipple dust caps.\n5.\nPosition bleed container, connect bleed hose to RHR/\nLHR Caliper, open bleed nipples (x1).\n6.\nPosition bleed container, connect bleed hose to RHF/\nLHR Caliper, open bleed nipples (x1).\n7.\nDepress brake pedal >60 mm and secure with support.\n8.\nTighten RHR/LHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n9.\nTighten RHF/LHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n10. Remove screws (x5) securing RH/LH rear wheel arch \nliner to body.\n11. Ease wheel arch liner downwards to access brake tube \nrear in line connection.\n12. Loosen and disconnect RH/LH rear brake tube union \nfrom front line connection (see Fig. 1).\n13. Loosen and disconnect RH/LH brake tube union from \nrear in line connection (see Fig. 2).\n14. Release brake tube from clips (x6), remove brake tube.\nInstallation\n1.\nInstall brake tube, connect unions, secure brake tube in \nclips (x6), torque tighten unions.\n2.\nPosition LH/RH rear wheel arch liner, install and tighten \nscrews (x5).\n3.\nInstall RH/LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.GB Wheel Arch \nLiner - Front - LH/RH - Renew).\n4.\nRemove pedal support.\n5.\nTop-up brake fluid.\n6.\nBleed brake Caliper with assistance.\n7.\nRemove bleed bottle.\n8.\nInstall bleed nipple dust caps.\n9.\nClean off excess fluid.\n10. Top-up brake fluid.\n11. Install road wheel(s)).\nRepair Operation Time (ROT)\nItem\nCode\nRear Wheel Brake Front to Rear Tube \nAssembly-Renew\nRH 06.06.BH\nRear Wheel Brake Front to Rear Tube \nAssembly-Renew\nLH\n06.06.BJ\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nFig. 1\nFig. 2\nA0606128\nA0606135\n",
+  "diagram_text_sample": [
+   "A0606128",
+   "A0606135"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 23,
+   "printed_page": "6-6-9",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 1728,
+  "n_body_lines": 46,
+  "n_images": 3,
+  "n_diagram_text": 2,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-9\n12. Lower vehicle on ramp.\nRH Front Caliper to Modulator Tube \nAssembly-Renew\nRemoval\n1.\nRemove Bulkhead heatsheild (see Workshop Manual \nprocedure 02.06.BC Heatshield - Bulkhead - Renew).\n2.\nRemove bleed nipple dust caps.\n3.\nPosition bleed container, connect bleed hose to RHR \nCaliper, open bleed nipples (x1).\n4.\nPosition bleed container, connect bleed hose to RHF \nCaliper, open bleed nipples (x1).\n5.\nDepress brake pedal >60 mm and secure with support.\n6.\nTighten RHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n7.\nTighten RHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n8.\nDisconnect RH front brake tube union from modulator \n(see Fig. 1).\n9.\nDisconnect RH front brake tube union from front brake \ntube in-line connection (see Fig. 2).\nRepair Operation Time (ROT)\nItem\nCode\nFront Caliper to Modulator Tube \nAssembly-Renew\nRH\n06.06.BK\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR..\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nFig. 1\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nFig. 2\nA0606127\nA0606125\n",
+  "diagram_text_sample": [
+   "A0606127",
+   "A0606125"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 24,
+   "printed_page": "6-6-10",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2225,
+  "n_body_lines": 61,
+  "n_images": 3,
+  "n_diagram_text": 2,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-10\nWorkshop Manual\nMay 2007\n10. Release brake tube from clips (x4), remove brake tube \n(see Fig. 3).\nInstallation\n1.\nInstall brake tube, connect unions, secure brake tube in \nclips (x4), torque tighten unions.\n2.\nRemove pedal support.\n3.\nTop-up brake fluid.\n4.\nBleed brake Caliper with assistance.\n5.\nRemove bleed bottle.\n6.\nInstall bleed nipple dust caps.\n7.\nClean off excess fluid.\n8.\nTop-up brake fluid.\n9.\nInstall Bulkhead heatsheild (see Workshop Manual \nprocedure 02.06.BC Heatshield - Bulkhead - Renew).\nRear Wheel Brake Tube Assembly-Renew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nRemove road wheel(s).\n3.\nRemove LH/RH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.GB Wheel Arch \nLiner - Front - LH/RH - Renew).\n4.\nRemove bleed nipple dust caps.\n5.\nPosition bleed container, connect bleed hose to RHR/\nLHR Caliper, open bleed nipples (x1).\n6.\nPosition bleed container, connect bleed hose to RHF/\nLHF Caliper, open bleed nipples (x1).\n7.\nDepress brake pedal >60 mm and secure with support.\n8.\nTighten RHR/LHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n9.\nTighten RHF/LHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n10. Loosen and disconnect RH/LH rear brake tube union \nfrom modulator (see Fig. 1).\nFig. 3\nRepair Operation Time (ROT)\nItem\nCode\nRear Wheel Brake Tube Assembly-\nRenew\nRH 06.06.BL\nRear Wheel Brake Tube Assembly-\nRenew\nLH\n06.06.BM\nA0606134\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nFig. 1\nA0606127\n",
+  "diagram_text_sample": [
+   "A0606134",
+   "A0606127"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 25,
+   "printed_page": "6-6-11",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2902,
+  "n_body_lines": 78,
+  "n_images": 2,
+  "n_diagram_text": 1,
+  "n_pymupdf_tables": 1,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-11\n11. Loosen and disconnect RH/LH brake tube union from in \nline connection (see Fig. 2).\n12. Release brake tube from clips (x2), remove brake tube.\nInstallation\n1.\nInstall brake tube, connect unions, secure brake tube in \nclips (x2), torque tighten unions.\n2.\nInstall LH/RH front wheel arch liner (see Workshop \nManual procedure 01.02.FB/01.02.GB Wheel Arch \nLiner - Front - LH - Renew\n3.\nRemove pedal support.\n4.\nTop-up brake fluid.\n5.\nBleed brake Caliper with assistance.\n6.\nRemove bleed bottle.\n7.\nInstall bleed nipple dust caps.\n8.\nClean off excess fluid.\n9.\nTop-up brake fluid.\n10. Install road wheel(s)).\n11. Lower vehicle on ramp.\nDynamic Stability Control Module-\nRenew\nRemoval\n1.\nRaise vehicle on ramp.\n2.\nDisconnect vehicle battery.\n3.\nRemove road wheel(s).\n4.\nRemove bleed nipple dust caps.\n5.\nPosition bleed container, connect bleed hose to LHR \nCaliper, open bleed nipples (x1).\n6.\nPosition bleed container, connect bleed hose to LHF \nCaliper, open bleed nipples (x1).\n7.\nDepress brake pedal >60 mm and secure with support.\n8.\nTighten LHR bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n9.\nTighten LHF bleed nipple, disconnect bleed hose, \nremove bleed container and fit dust cap.\n10. Remove LH front wheel arch liner (see Workshop \nManual procedure 01.02.FB Wheel Arch Liner - Front - \nLH - Renew).\n11. Disconnect modulator multiplug.\n12. Mark brake pipe unions for assembly purposes. Loosen \nand disconnect brake pipe unions (x6) from modulator. \nPlug modulator and pipe connections.\n13. Remove Torx bolts (x3) securing modulator mounting \nbracket to body. Remove modulator.\n14. Remove Torx bolts (x3) securing modulator to mounting \nbracket. Collect mounting bracket from modulator.\nInstallation\n1.\nInstall modulator to mounting bracket, install and torque \ntighten Torx bolts (x3).\n2.\nInstall modulator to body, install and torque tighten Torx \nbolts (x3).\n3.\nRemove plugs. Install and torque tighten brake unions \n(x6) to modulator.\n4.\nConnect modulator multiplug.\nFig. 2\nRepair Operation Time (ROT)\nItem\nCode\nDynamic Stability Control Module-\nRenew\n06.06.EA\nA0606128\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": [
+   "A0606128"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 26,
+   "printed_page": "6-6-12",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 356,
+  "n_body_lines": 7,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-12\nWorkshop Manual\nMay 2007\n5.\nInstall wheel arch liner. (see Workshop Manual \nprocedure 01.02.FB Wheel Arch Liner - Front - LH - \nRenew).\n6.\nBleed braking system (see Workshop Manual procedure \n06.07.DD Brake Hydraulic System - Flush/Refill/Bleed).\n7.\nInstall road wheel/s.\n8.\nLower vehicle on ramp.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 27,
+   "printed_page": "6-6-13",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 83,
+  "n_body_lines": 0,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-6-13\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 28,
+   "printed_page": "6-6-14",
+   "section": "06.06",
+   "subsystem": "Brake Actuation System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 83,
+  "n_body_lines": 0,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Brake Actuation System (06.06)\nBrake System (06.00)\n6-6-14\nWorkshop Manual\nMay 2007\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 29,
+   "printed_page": "6-7-1",
+   "section": "06.07",
+   "subsystem": "Power Brake System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2182,
+  "n_body_lines": 23,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Power Brake System (06.07)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-7-1\nBrake System (06.00)\nPower Brake System (06.07)\nBrake Booster\nThe brake booster comprises a chamber divided by a diaphragm plate and is secured to the brake pedal housing.\nAs the brake pedal is pressed, a poppet valve opens allowing atmospheric pressure into the drivers side of the diaphragm. \nAtmospheric pressure builds up on the drivers side of the diaphragm and pushes against the partial vacuum on the other \nside. This additional force boosts the applied brake pedal force up to 6.5 times.\nWhen the brake pedal is released, the poppet valve closes. The pressure on the diaphragm reduces and the compression \nspring returns the diaphragm to the release position.\nEmergency Brake Assist\nIn an emergency braking situation, a driver presses down on the brake pedal much faster than in normal braking \nconditions, but often without sufficient force. The initial application of the brake pedal is a reflex reaction. After the initial \napplication, many drivers do not brake hard enough because of concerns that they might cause the vehicle to skid. To aid \nthe driver, the panic brake assist (PBA) intervenes in bringing the vehicle to a halt, sooner and in a controlled manner, in \nemergency braking situation. The PBA system monitors the speed of brake pedal activation, and at a calibrated pedal \nactivation speed, the PBA provides maximum brake force and makes full use of the ABS.\nPBA is controlled by the ABS/DSC module, which monitors a travel sensor attached to the internal vacuum diaphragm of \nthe brake booster. The sensor determines the position of the diaphragm and the speed of the diaphragm movement. If the \nsensor's signal indicates an emergency braking situation, the\nABS/DSC module will open an electric solenoid on the brake booster. The solenoid directs atmospheric pressure into the \nrear of the brake booster, causing the booster diaphragm to move forward to fully apply the brakes. PBA takes full benefit \nof ABS to stop the vehicle in a controlled manner and in the shortest distance possible. When the brake pedal is released \nthe ABS/DSC module instantly releases the brakes.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 30,
+   "printed_page": "6-7-2",
+   "section": "06.07",
+   "subsystem": "Power Brake System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 3348,
+  "n_body_lines": 102,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 2,
+  "text": "Power Brake System (06.07)\nBrake System (06.00)\n6-7-2\nWorkshop Manual\nMay 2007\nSpecifications\nMaintenance\nBrake Booster-RHD-Renew\nRemoval\n1.\nRemove brake master cylinder (see Workshop Manual \nprocedure 06.06.EB Brake Master Cylinder Assembly \nRenew).\n2.\nRemove oil dipstick.\n3.\nRemove vacuum hose.\n4.\nDisconnect multiplugs (x2).\n5.\nRemove pedal cover.\n6.\nRemove clevis pin and clip. \n7.\nRemove servo securing nuts (x4). \n8.\nRemove servo assembly. \n9.\nRemove brake light switch.\nInstallation\n1.\nInstall brake light switch. \n2.\nInstall servo assembly.\n3.\nInstall servo retaining nuts (x4) (torque). \n4.\nInstall clevis pin and clip. \n5.\nInstall pedal cover.\n6.\nConnect multiplugs (x2).\n7.\nInstall vacuum hose.\n8.\nInstall dipstick.\n9.\nInstall brake master cylinder (see Workshop Manual \nprocedure 06.06.EB Brake Master Cylinder Assembly \nRenew).\nBrake Booster-LHD-Renew\nRemoval\n1.\nMove drivers seat fully rearward.\n2.\nRemove clevis pin and clip. \n3.\nRemove booster securing nuts (x4). \n4.\nRemove corner cross brace.\n5.\nMove expansion tank aside for access (bolt x1, nut x1, \nhose clips x2, multiplug x1).\n6.\nRemove vacuum hose move aside.\n7.\nRemove bolts (x2) from clutch pipe bracket and move \naside.\n8.\nDisconnect clutch reservoir feed pipe.\n9.\nDisconnect multiplugs (x4).\n10. Disconnect brake pipes from master cylinder (move \naside).\n11. Remove booster assembly. \n12. Split components.\n13. Remove reservoir securing screw (for access to securing \nnut).\n14. Remove master cylinder from booster (nuts x2).\n15. Re-fit components.\n16. Install master cylinder to booster (nuts x2).\n17. Install reservoir securing screw.\nTorque Figures\nDescription\nNm.\nlb. / ft.\nBrake Booster Mount\n21-24\n15.5-18\nRepair Operation Time (ROT)\nItem\nCode\nBrake Booster-Renew\n06.07.AB\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nAfter installing a new brake booster, a new brake light \nswitch, mounted on the brake pedal block, must be \ninstalled.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Booster-Renew\n06.07.AC\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 31,
+   "printed_page": "6-7-3",
+   "section": "06.07",
+   "subsystem": "Power Brake System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 3446,
+  "n_body_lines": 94,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 2,
+  "text": "Power Brake System (06.07)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-7-3\nInstallation\n1.\nInstall booster assembly.\n2.\nConnect brake pipes to master cylinder.\n3.\nInstall bolts (x2) clutch pipe bracket.\n4.\nConnect clutch reservoir feed pipe.\n5.\nConnect multiplugs (x4).\n6.\nInstall vacuum hose.\n7.\nInstall expansion tank aside (bolt x1, nut x1, hose clips \nx2, multiplug x1).\n8.\nInstall corner cross brace (torque) (only fully tighten \nwhen vehicle on level floor).\n9.\nInstall servo retaining nuts (x4) (torque). \n10. Install clevis pin and clip. \n11. Bleed Brakes (see Workshop Manual procedure \n06.06.AD Pad Kit - Manual Brake and Clutch Pedal - \nRenew).\n12. Top-up coolant.\nBrake Fluid Reservoir-Renew\nRemoval\n1.\nRemove corner cross brace.\n2.\nMove expansion tank aside for access (bolt x1, nut x1, \nhose clips x2, multiplug x1).\n3.\nDisconnect clutch reservoir feed pipe.\n4.\nDisconnect multiplugs (x2).\n5.\nDisconnect brake pipes from master cylinder (move \naside).\n6.\nRemove reservoir holding screw for access to master \ncylinder retaining nut.\n7.\nRemove master cylinder from booster (nuts x2).\n8.\nRemove reservoir from master cylinder.\nInstallation\n1.\nFit new seals and install reservoir to master cylinder. \n2.\nInstall master cylinder to booster (nuts x2).\n3.\nInstall reservoir holding screw for access to master \ncylinder retaining nut\n4.\nConnect brake pipes to master cylinder.\n5.\nConnect clutch reservoir feed pipe.\n6.\nConnect multiplugs (x2).\n7.\nInstall expansion tank aside (bolt x1, nut x1, hose clips \nx2, multiplug x1).\n8.\nInstall corner cross brace (torque) (only fully tighten \nwhen vehicle on level floor).\n9.\nBleed Brakes (see Workshop Manual procedure \n06.07.DD Brake Hydraulic System - Flush/Refill/Bleed).\n10. Top-up coolant.\nBrake Bleeding - AMDS\nUse the AMDS to bleed the brakes if you are bleeding the \nbrake system after you replaced a major component, for \nexample: a modulator or a master cylinder or when filling \nfrom empty.\nIf you are bleeding a caliper, you can use a manual brake- \nbleed procedure.\n1.\nConnect the AMDS.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Fluid Reservoir-Renew\nLHD 06.07.DA\nBrake Fluid Reservoir-Renew\nRHD 06.07.DH\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Bleeding with AMDS\n06.07.DD\n WARNING \nBRAKE FLUID IS POISONOUS.\nDO NOT DRINK THE BRAKE FLUID OR LET IT TOUCH \nYOUR SKIN OR EYES. IF YOU GET BRAKE FLUID IN \nYOUR MOUTH, GET MEDICAL AID IMMEDIATELY. \nFLUSH ALL BRAKE FLUID FROM YOUR EYES OR SKIN \nWITH WATER AND GET MEDICAL AID.\nCaution\nDo not let brake fluid touch the vehicle paint work. If \nyou do the paintwork can be damaged. Flush all spilled \nbrake fluid from the paintwork with water.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 32,
+   "printed_page": "6-7-4",
+   "section": "06.07",
+   "subsystem": "Power Brake System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2975,
+  "n_body_lines": 81,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 1,
+  "text": "Power Brake System (06.07)\nBrake System (06.00)\n6-7-4\nWorkshop Manual\nMay 2007\n2.\nClean each caliper around the bleed screws. \nRemove the dust caps.\n3.\nPrepare a bleed tube and a bottle that contains a small \nquantity of clean brake fluid.\n4.\nIf necessary, top up the brake fluid reservoir with brake \nfluid from a new container.\n5.\nSwitch on the AMDS and load the ‘Anti-lock braking \ndiagnostics’ software.\n6.\nSelect ‘Brake Bleed’ and follow the AMDS instructions.\nBrake Master Cylinder and Vacuum \nBooster-Renew\nRemoval\n1.\nMove drivers seat fully rearward.\n2.\nRemove clevis pin and clip. \n3.\nRemove booster securing nuts (x4). \n4.\nRemove corner cross brace.\n5.\nMove expansion tank aside for access (bolt x1, nut x1, \nhose clips x2, multiplug x1).\n6.\nRemove vacuum hose move aside.\n7.\nRemove bolts (x2) from clutch pipe bracket and move \naside.\n8.\nDisconnect clutch reservoir feed pipe.\n9.\nDisconnect multiplugs (x4).\n10. Disconnect brake pipes from master cylinder (move \naside).\n11. Remove booster assembly. \nInstallation \n1.\nInstall booster assembly.\n2.\nConnect brake pipes to master cylinder.\n3.\nInstall bolts (x2) clutch pipe bracket.\n4.\nConnect clutch reservoir feed pipe.\n5.\nConnect multiplugs (x4).\n6.\nInstall vacuum hose.\n7.\nInstall expansion tank aside (bolt x1, nut x1, hose clips \nx2, multiplug x1).\n8.\nInstall corner cross brace (torque) (only fully tighten \nwhen vehicle on level floor).\n9.\nInstall servo retaining nuts (x4) (torque). \n10. Install clevis pin and clip. \n11. Bleed Brakes (see Workshop Manual procedure \n06.07.DD Brake Hydraulic System - Flush/Refill/Bleed).\n WARNING \nBRAKE FLUID THAT CONTAINS WATER CAN AFFECT \nTHE PERFORMANCE OF THE BRAKES AND CAUSE \nCORROSION IN THE BRAKE SYSTEM.\nIF YOU KEEP BRAKE FLUID IN OPEN CONTAINERS, IT \nWILL ABSORB WATER VAPOUR.\nUSE ONLY BRAKE FLUID FROM NEW CONTAINERS \nWHEN YOU TOP-UP THE BRAKE FLUID RESERVOIR..\nWhen you bleed a brake caliper, always bleed the inner \nbleed screw first, followed by the outer bleed screw, \nthen bleed the inner bleed screw again.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Master Cylinder and Vacuum \nBooster-Renew\nLHD 06.07.DE\nBrake Master Cylinder and Vacuum \nBooster-Renew\nRHD 06.07.DG\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 33,
+   "printed_page": "6-7-5",
+   "section": "06.07",
+   "subsystem": "Power Brake System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 2080,
+  "n_body_lines": 57,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 1,
+  "text": "Power Brake System (06.07)\nBrake System (06.00)\nMay 2007\nWorkshop Manual\n6-7-5\n12. Top-up coolant.\nBrake Master Cylinder-Renew\nRemoval\n1.\nRemove corner cross brace.\n2.\nMove expansion tank aside for access (bolt x1, nut x1, \nhose clips x2, multiplug x1).\n3.\nDisconnect clutch reservoir feed pipe.\n4.\nDisconnect multiplugs (x2).\n5.\nDisconnect brake pipes from master cylinder (move \naside).\n6.\nRemove reservoir holding screw for access to master \ncylinder retaining nut.\n7.\nRemove master cylinder from booster (nuts x2).\nInstallation\n1.\nOn new master cylinder - Remove reservoir holding \nscrew for access to master cylinder retaining nut\n2.\nInstall master cylinder to booster (nuts x2).\n3.\nInstall reservoir holding screw for access to master \ncylinder retaining nut\n4.\nConnect brake pipes to master cylinder.\n5.\nConnect clutch reservoir feed pipe.\n6.\nConnect multiplugs (x2).\n7.\nInstall expansion tank aside (bolt x1, nut x1, hose clips \nx2, multiplug x1).\n8.\nInstall corner cross brace (torque) (only fully tighten \nwhen vehicle on level floor).\n9.\nBleed Brakes (see Workshop Manual procedure \n006.07.DD Brake Hydraulic System - Flush/Refill/\nBleed).\n10. Top-up coolant.\nRepair Operation Time (ROT)\nItem\nCode\nBrake Master Cylinder-Renew\nLHD 06.07.EA\nBrake Master Cylinder-Renew\nRHD 06.07.EB\nWARNING\nAVOID SKIN / EYE CONTACT OR INGESTION OF \nBRAKE FLUID. IF SKIN OR EYES ARE SPLASHED WITH \nBRAKE FLUID, RINSE THE AFFECTED AREA \nIMMEDIATELY WITH PLENTY OF WATER AND OBTAIN \nMEDICAL ATTENTION. IF BRAKE FLUID IS INGESTED, \nOBTAIN IMMEDIATE MEDICAL ATTENTION.\nWARNING\nBRAKE FLUID IS HYGROSCOPIC. IF KEPT IN OPENED \nCONTAINERS IT WILL ABSORB WATER VAPOUR. USE \nONLY BRAKE FLUID FROM FRESHLY OPENED \nCONTAINERS WHEN TOPPING-UP THE BRAKE FLUID \nRESERVOIR.\nCaution\nBrake fluid must not be allowed to contact the vehicle \npaint work. Remove spilt brake fluid from the paint work \nby rinsing away with running water.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\nCaution\nAlways plug pipe ends to prevent ingress of dirt or \nmoisture into the system.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 34,
+   "printed_page": "6-7-6",
+   "section": "06.07",
+   "subsystem": "Power Brake System",
+   "document_version": "May 2007",
+   "flags": []
+  },
+  "n_chars": 78,
+  "n_body_lines": 0,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Power Brake System (06.07)\nBrake System (06.00)\n6-7-6\nWorkshop Manual\nMay 2007\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 35,
+   "printed_page": "6-9-1",
+   "section": "06.09",
+   "subsystem": "Anti-lock Braking System (ABS)",
+   "document_version": "Issue 4, November 2008",
+   "flags": []
+  },
+  "n_chars": 3447,
+  "n_body_lines": 65,
+  "n_images": 1,
+  "n_diagram_text": 2,
+  "n_pymupdf_tables": 0,
+  "text": "Anti-lock Braking System (ABS) (06.09)\nBrake system (06.00)\nIssue 4, November 2008\nWorkshop Manual\n6-9-1\nBrake system (06.00)\nAnti-lock Braking System (ABS) (06.09)\nThe anti-lock braking system (ABS) is a four-channel system \nhaving independent inputs from all four-wheel speed \nsensors.\nThe ABS module, monitors signals from the sensors to \ncalculate, brake slip and the acceleration / deceleration of \nindividual wheels. When the brake pedal is depressed, and \nthe ABS module detects incipient wheel lock-up from the \nincoming signals, it triggers the re-circulation pump inside \nthe module’s hydraulic modulator, and the solenoid valves \nfor the wheel(s) concerned. Brake pressure, is then \nmodulated to increase / decrease or remain constant at the \nwheel(s) concerned until wheel lock-up is eliminated. The \nABS provides self-diagnosis and any malfunction within the \nsystem will be indicated to the driver by the illumination of \nthe brake warning light and ‘ABS FAULT’ displayed in the \nmessage centre right. Should a fault develop within the ABS, \nthe brake system will operate conventionally and with the \nsame standard of performance as a vehicle not equipped \nwith ABS.\nDynamic Stability Control\nDynamic Stability Control (DSC) is a closed-loop system \ndesigned to enhance driving safety by improving vehicle \nhandling when the tyres are at the limits of their grip \ncapabilities. This is achieved through instantaneous, \nelectronically controlled, reduction of engine torque and \nstrategic application of the brakes at individual wheels.\nBy using the principle that by controlling the brakes \nindividually it is possible, to an extent, to steer the vehicle.\nThis principle can be used to enhance driving safety by \ncorrecting the vehicle’s yaw moment (turning force), when \nthe vehicle fails to follow the driver’s steering inputs.\nConcept\nSatisfactory handling is determined according to whether a \nvehicle maintains a path, which accurately reflects the \ndriver’s input (steering wheel angle) while at the same time \nremaining stable.\nThe ABS / DSC module measures the vehicle’s motion using \nthe sensors below and processes the information to maintain \nvehicle control and stability within its ultimate control limits, \nwhich are determined by the physical limits set by the tyre’s \ngrip.\nWheel speed sensors - Longitudinal acceleration.\nlateral acceleration sensor - Lateral acceleration.\nYaw rate sensor - Yaw rate, defined as the rotation around \nthe vertical axis.\nWhen there is insufficient tyre grip for the driving situation \n(for example, the driver has entered a corner too fast) the \nDSC will maintain stability and optimise the cornering and \nstopping performance, but cannot always prevent the \nvehicle from running wide.\nDriver demand is measured by using the steering wheel \nangle sensor and vehicle speed to calculate the optimum \nyaw rate. This is compared to the actual measured yaw-rate \nand a yaw-rate calculated from the lateral acceleration and \nthe vehicle speed. If the deviation between these \nmeasurements is too great, an understeer or oversteer \ncorrection is made.\nThe first step in this process is to determine how the vehicle \nshould respond to driver demand (ideal response) and how \nit actually does respond (actual response). Hydraulic control \nvalves can then be activated to generate brake pressure and \n/ or engine torque reduction can be used to maintain the \n06-09-003\n06-09-004\n-ÌiiÀ}Ê\u001fÌ\n",
+  "diagram_text_sample": [
+   "06-09-003",
+   "06-09-004"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 36,
+   "printed_page": "6-9-2",
+   "section": "06.09",
+   "subsystem": "Anti-lock Braking System (ABS)",
+   "document_version": "Issue 4, November 2008",
+   "flags": []
+  },
+  "n_chars": 4833,
+  "n_body_lines": 101,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Anti-lock Braking System (ABS) (06.09)\nBrake system (06.00)\n6-9-2\nWorkshop Manual\nIssue 4, November 2008\ndifference between the ideal and actual response within a \ntolerance band. This directly influences the forces on the \ntires to generate a corrective yaw moment to reduce the side \nforces of the tires where appropriate \nSystem Overview\nThe DSC system embraces capabilities far beyond that of \nABS, or ABS and traction control combined, while relying on \nthe components of these systems. It also incorporates these \nadditional sensors for measuring the vehicle’s motion and \nbrake system pressure:\nYaw rate sensor - located centrally on the transmission \ntunnel.\nLateral acceleration sensor - integrated with the yaw rate \nsensor.\nSteering angle sensor - located on the upper steering \ncolumn.\nPressure transducer - located on master cylinder.\nThe ABS / DSC module supports data exchange with other \nvehicle electronic systems via the CAN network; the module \nalso enables diagnostic interrogation using WDS. \nThe following components register driver demand and the \nABS / DSC module processes their signals as a basis for \ndefining an ideal response:\nPCM - position of accelerator pedal. \nBrake master cylinder pressure transducer - driver’s \nbraking effort.\nSteering angle sensor - position of steering wheel.\nThere are many supplementary parameters also included in \nthe processing calculations these include the coefficient of \nfriction and vehicle speed. The ABS / DSC module monitors \nthese factors based on signals transmitted by the sensors for:\n• Wheel speed\n• Lateral acceleration\n• Brake pressure\n• Yaw rate\nUsing these parameters, the function of the ABS / DSC \nmodule is to determine the current vehicle status based on \nthe yaw-rate signal and the slip as estimated by the ABS / \nDSC module. It then maintains the vehicle response within \na tolerance of the ‘normal’ behaviour, which is easily \ncontrolled by the driver.\nIn order to generate the desired yaw behaviour the ABS / \nDSC module controls the selected wheels using the ABS \nhydraulic system and engine control system. In the event of \nengine intervention, the ABS / DSC module calculates the \ntorque which should be supplied by the engine to the \nwheels, and relays this request signal to the PCM which \nimplements the torque request.\nThe PCM receives signals from the DSC system via the CAN \nbus and reduces engine torque as follows:\n• The throttle is positioned to provide the requested engine \ntarget torque.\n• During the transient phase of torque reduction caused by \nmechanical and combustion delays, other alternative \ntorque reduction methods are used to provide a quicker \nresponse.\n• The ignition is retarded and / or the fuel is cut-off at the \ninjectors at selected cylinders.\n• Ignition and fuelling are reinstated when the engine \ntorque reaches the requested value \nOperation Summary\n• DSC is switched ‘ON’ when the engine is started\n• When the system is operating, the DSC light in the \ninstrument cluster will flash, at the rate of twice a second\n• DSC can be switched ‘OFF / ON’ by pressing the DSC \nswitch\n• The DSC light in the instrument cluster will illuminate \ncontinuously when the system is switched ‘Off’.\n• ‘DSC OFF’ will be displayed in the message centre right to \nindicate the system has been switched ‘OFF’\n• A malfunction in the traction control system will be \nindicated to the driver by the following:\n• The DSC light in the instrument cluster will illuminate \ncontinuously\n• The message ‘DSC NOT AVAILABLE’ will be displayed \nin the message centre right\n• If vehicle speed control is engaged it will automatically \ndisengage when traction control is operating.\nTraction Control\nTraction control is a function of DSC, and is operated in \nassociation with DSC. Traction control prevents excessive \nwheel-spin at standing starts, or during acceleration. Wheel-\nspin is usually caused by excessive use of the accelerator \npedal, or slippery, loose or bumpy road surfaces. To prevent \nexcessive wheel-spin and maintain vehicle stability such \nsituations are overcome by the intervention of the traction \ncontrol system by:\n• Braking the driven-wheel when it starts to slip\n• And / or adapting the engine torque to a level \ncorresponding to the traction available on the road \nsurface. \nFunctional Description\nTraction control uses the ABS electronic and mechanical / \nhydraulic hardware with additional valves to control the \nbraking pressure at the calipers. An engine interface also \nenables the engine to respond to torque reduction requests \nfrom the traction control. As with ABS, the signals from the \nwheel-speed sensors are supplied to the ABS module, where \nthey are used to calculate the wheel-slip of the individual \nwheels. Traction control intervention is initiated if the slip at \none of the wheels is excessive.\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 37,
+   "printed_page": "6-9-3",
+   "section": "06.09",
+   "subsystem": "Anti-lock Braking System (ABS)",
+   "document_version": "Issue 4, November 2008",
+   "flags": []
+  },
+  "n_chars": 3047,
+  "n_body_lines": 31,
+  "n_images": 3,
+  "n_diagram_text": 213,
+  "n_pymupdf_tables": 0,
+  "text": "Anti-lock Braking System (ABS) (06.09)\nBrake system (06.00)\nIssue 4, November 2008\nWorkshop Manual\n6-9-3\nEngine Intervention\nIn the event of wheel-slip the ABS / DSC module calculates \nthe torque, which should be applied by the engine to reduce \nthe wheel-slip (this torque does not exceed driver demand). \nEngine torque reduction is then requested from the PCM via \nthe CAN bus. The PCM, in response to these signals, reduces \nengine torque by controlling the ignition and fuelling. A \ntraction control gearshift pattern is automatically selected \nwithin the automatic transmission software whenever \ntraction control is active.\nBrake Intervention\nThis function operates by increasing the pressure in the \nbrake caliper of the slipping wheel, by closing the separation \nvalve and the inlet valve of the non-slipping wheel and \nrunning the modulator pump. This takes fluid from the fluid \nreservoir via the non-actuated master cylinder and \npressurizes the brake caliper. The pressure is modulated at \nthe caliper via the inlet and outlet valves to achieve the \ndesired wheel-slip target to maximize traction.\nABS / DSC Circuit\nSpecifications\nSR,05\nUR,05\nYR,0.5\nNR,0.5\nWR,05\nNR,05\nYG,05\nWG,05\nYU,05\nWU,05\nW,05\nN,05\nW,0.5\nU,0.5\nR,0.5\nP,0.5\nY,0.5\nB,0.5\nWG,0.5\nGB,0.5\nB,0.5\nBG,0.5\nGW,0.5\nP,0.5\nU,0.5\nU,3.0\nBK,1.0\nBK,1.0\nP,0.35\nP,0.35\nP,0.35\nU,3.0\nWG,05\nYG,05\nWU,05\nSR,05\nUR,05\nYR,0.5\nNR,0.5\nWG,05\nYG,05\nWU,05\nWG,05\nYG,05\nWU,05\nYU,05\nYU,05\nYU,05\nModule-ABS\nOBD2-Body (B)\nEarth-Module ABS\nEarth-Module ABS\nC1184-18\nC2410-6\nSensor-Brake Pressure\nSensor-Brake Pedal Travel\nSensor-Rear ABS-LH\nC0746-7\nC0746-6\nC0746-5\nSwitch-Brake Boost\nSensor-Yawrate / Acceleration\nC2411-6\nC2411-5\nC2411-4\nC2411-3\nC0144-7\nC0144-3\nC0144-2\nSensor-Front ABS-LH\nSensor-Front ABS-RH\nC2410-10\nC2410-9\nC2410-8\nSensor-Rear ABS-RH\nC0746-4\nC0144-1\nC2410-7\nC0877-7\nK-LINE\nSPL50-KL/FA\nC0362-1\nC0434-1\nC2444-2\nSIG\nC2444-1\nGND\nC2444-3\nSENSP\nC2446-2\nGND\nC2446-1\nSENSPT\nC2446-3\nSIG\nC0501-47\nGND\nC0501-16\nGND\nC0501-2\nK-LINE\nC0501-24\nGND\nC0501-31\nPWM\nC0501-30\nNC\nC0501-25\nCAN HS-\nC0501-28\nSIG\nC0501-27\nNO\nC0501-29\nCAN HS+\nC0501-6\nCLUST_SP\nC0501-17\nPWR\nC0501-5\nGND\nC0501-32\nBATT FEED\nC0501-7\nSENSPT\nC0501-3\nSIG\nC0501-20\nSIG\nC0501-19\nGND\nC0501-18\nSENSP\nC0501-4\nIGN FEED\nC0501-46\nF/L/GND\nC0501-45\nF/L/SIG\nC0501-42\nR/R/GND\nC0501-43\nR/R/SIG\nC0501-36\nR/L/SIG\nC0501-34\nF/R/SIG\nC0501-33\nF/R/GND\nC0501-1\nBATT FEED\nC0501-37\nR/L/GND\nC2448-5\nC2448-3\nC2448-2\nC2448-1\nC2448-4\nC1656-3\nCLUS_SP\nC1656-2\nCAN HS+\nC1656-1\nCAN HS-\nC1656-5\nGND\nC0516-2\n-\nC0516-1\n+\nC0517-2\n-\nC0517-1\n+\nC0502-1 +\nC0503-2\n-\nC0503-1 +\nC0502-2\n-\nSensor\nSteering Angle\nSheet 61\nF4\n30.0 Amps\nRelay 1\nUnderbonnet Fusebox\nDIODE 1\nF28\n10.0 Amps\nF20\n30.0 Amps\nF19\n30.0 Amps\nEarth\nSteering Angle\nSensor\nC0576-1\nC0577-4\nC2608-1 VBATT\nC0573-2\nC0571-3\nC0573-3\nC0578-8\nSPL5-VIGN/FOR\nC1672-5\nVPWR\nC1672-8\nGND\n011-6-003\nOils/Greases\nBrake Fluid\nCastrol Response Super Dot 4 \nTorque Figures\nDescription\nNm.\nlb. / ft.\nModulator to Bracket\n5\n4\nModulator / Bracket to body\n9\n7\nBrake hose unions\n17\n14\n13\n10.5\n17 Nm.\n17 Nm.\n17 Nm.\n14 Nm.\n14 Nm.\n14 Nm.\n",
+  "diagram_text_sample": [
+   "SR,05",
+   "UR,05",
+   "YR,0.5",
+   "NR,0.5",
+   "WR,05",
+   "NR,05",
+   "YG,05",
+   "WG,05",
+   "YU,05",
+   "WU,05",
+   "W,05",
+   "N,05"
+  ]
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 38,
+   "printed_page": "6-9-4",
+   "section": "06.09",
+   "subsystem": "Anti-lock Braking System (ABS)",
+   "document_version": "Issue 4, November 2008",
+   "flags": []
+  },
+  "n_chars": 3229,
+  "n_body_lines": 81,
+  "n_images": 2,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 1,
+  "text": "Anti-lock Braking System (ABS) (06.09)\nBrake system (06.00)\n6-9-4\nWorkshop Manual\nIssue 4, November 2008\nMaintenance\nABS Modulator - Remove and Install\nRemove\n1.\nDisconnect the vehicle battery.\n2.\nRaise the vehicle and make it safe.\n3.\nRemove the four road wheels.\n4.\nRemove the dust caps from the four brake caliper bleed \nnipples .\n5.\nPut a container in position under the rear left-side \ncaliper to collect brake fluid.\n6.\nConnect a bleed hose to rear left-side caliper.\n7.\nOpen the bleed nipple.\n8.\nPut a container in position under the front left-side \ncaliper to collect brake fluid.\n9.\nConnect a bleed hose to front left-side caliper\n10. Open the bleed nipple.\n11. Operate the brake pedal more than 60 mm and install a \npedal clamp to hold it.\n12. Tighten the two bleed nipples.\n13. Disconnect the two bleed hoses.\n14. Remove the two fluid containers.\n15. Install the two dust caps.\n16. Remove the five or six screws that attach the rear half of \nthe front left wheelarch liner.\n17. Remove the self-tapping screw that attaches the rear of \nthe wheelarch liner into the wheelarch.\n18. Move the wheel arch liner to get access.\n19. Disconnect the electrical connector from the modulator.\n20. Put a label on each brake pipe union for the assembly \nprocedure.\n21. Loosen and disconnect the six brake pipe unions from \nthe modulator. Install plugs into the modulator and the \npipe connections.\n22. Remove the three M8 Torx-head screws (1) that attach \nthe modulator mounting bracket to the body.\n23. Remove the modulator.\n24. Remove the three M6 Torx-head bolts that attach the \nmodulator to the mounting bracket. Remove the  \nmounting bracket from the modulator.\nInstallation\n1.\nInstall the modulator onto the mounting bracket.\n2.\nInstall and torque the three M6 Torx-head bolts.\n3.\nInstall the modulator to the body.\n4.\nInstall and torque the three M8 Torx-head screws.\n5.\nRemove the sealing plugs.\n6.\nInstall and torque the six brake unions to the modulator.\n7.\nConnect the electrical connector to the modulator.\n8.\nPut the wheel arch liner back in the correct position.\n9.\nInstall the self-tapping screw that attaches the rear of the \nwheelarch liner into the wheelarch.\n10. Install the five or six screws to attach the wheel arch \nliner.\n11. Bleed the braking system (Refer to ’Brake Bleeding - \nAMDS’, page 6-7-3).\n12. Install the road wheels.\nRepair Operation Time (ROT)\nItem\nCode\nABS Modulator - Remove and Install\n06.09.AA\nWARNING\nBRAKE FLUID IS POISONOUS.\nDO NOT DRINK THE BRAKE FLUID OR LET IT TOUCH \nYOUR SKIN OR EYES. IF YOU GET BRAKE FLUID IN \nYOUR MOUTH, GET MEDICAL AID IMMEDIATELY. \nFLUSH ALL BRAKE FLUID FROM YOUR EYES OR SKIN \nWITH WATER AND GET MEDICAL AID.\nWARNING\nHYDRAULIC FLUID ABSORBS WATER VAPOUR. ONLY \nUSE BRAKE FLUID FROM NEW CONTAINERS WHEN \nYOU FILL THE BRAKE FLUID RESERVOIR. IF YOU DO \nNOT, IN THE FLUID CAN CAUSE THE PERFORMANCE \nOF THE BRAKES TO DECREASE.\nCaution\nDo not let brake fluid touch the vehicle paint work. If \nyou do the paintwork can be damaged. Flush all spilled \nbrake fluid from the paintwork with water.\nNote: Put absorbent cloth around the brake fluid reservoir \nfiller neck to absorb spilled brake fluid.\nCaution\nSeal all pipe ends and open ports to prevent \ncontamination.\n1\n",
+  "diagram_text_sample": []
+ },
+ {
+  "source_document": "aston-martin-manual_brakes.pdf",
+  "meta": {
+   "pdf_page": 39,
+   "printed_page": "6-9-5",
+   "section": "06.09",
+   "subsystem": "Anti-lock Braking System (ABS)",
+   "document_version": "Issue 4, November 2008",
+   "flags": []
+  },
+  "n_chars": 360,
+  "n_body_lines": 8,
+  "n_images": 1,
+  "n_diagram_text": 0,
+  "n_pymupdf_tables": 0,
+  "text": "Anti-lock Braking System (ABS) (06.09)\nBrake system (06.00)\nIssue 4, November 2008\nWorkshop Manual\n6-9-5\n13. Lower the vehicle.\nWARNING\nBEFORE YOU DRIVE THE VEHICLE, OPERATE THE \nFOOT BRAKE PEDAL 2 OR 3 TIMES TO MAKE SURE \nTHAT THE FOOT BRAKE OPERATES CORRECTLY. YOU \nMUST OPERATE BRAKE CALIPER PISTONS TO CLOSE \nTHE SPACE BETWEEN THE BRAKE PADS AND THE \nDISC.\n",
+  "diagram_text_sample": []
+ }
+]
